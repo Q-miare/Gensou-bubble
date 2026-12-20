@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#26394a">
+<title>幻想郷大絵図　｜　幻想バブル</title>
+<style>/*CSS*/</style>
+</head>
+<body>
+<svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+ <symbol id="onmyo" viewBox="0 0 72 72">
+  <circle cx="36" cy="36" r="31" fill="#fff6df" stroke="#f0c76e" stroke-width="3.2"/>
+  <path d="M36,5 A31,31 0 0,1 36,67 A15.5,15.5 0 0,1 36,36 A15.5,15.5 0 0,0 36,5 Z" fill="#c53629"/>
+  <circle cx="36" cy="20.5" r="5.4" fill="#c53629"/>
+  <circle cx="36" cy="51.5" r="5.4" fill="#fff6df"/>
+ </symbol>
+ <symbol id="searchI" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6.6"/><path d="m15 15 6 6"/></symbol>
+ <symbol id="mapI" viewBox="0 0 24 24"><path d="m2 5 7-2 6 2 7-2v16l-7 2-6-2-7 2zM9 3v16m6-14v16"/></symbol>
+ <symbol id="homeI" viewBox="0 0 24 24"><path d="m2 11 4-2 6-6 6 6 4 2H2Zm4 0v9h12v-9m-8 9v-6h4v6M4 20h16M5 5l2 2m12-2-2 2"/></symbol>
+ <symbol id="helpI" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M8.8 9a3.3 3.3 0 0 1 6.6.1c0 2.7-3.4 2.6-3.4 5m0 3v.1"/></symbol>
+ <symbol id="closeI" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+ <symbol id="plusI" viewBox="0 0 24 24"><path d="M4 12h16m-8-8v16"/></symbol>
+ <symbol id="minusI" viewBox="0 0 24 24"><path d="M4 12h16"/></symbol>
+ <symbol id="tiltI" viewBox="0 0 24 24"><path d="M5 8h14l3 11H2zM6 4h12M9 15l3-3 3 3"/></symbol>
+ <symbol id="tagI" viewBox="0 0 24 24"><path d="M3 4h18v13H13l-4 4v-4H3zM7 9h10M7 13h6"/></symbol>
+ <symbol id="hiddenI" viewBox="0 0 24 24"><path d="M3 4h18v13H13l-4 4v-4H3zM2 2l20 20"/></symbol>
+ <symbol id="dieI" viewBox="0 0 24 24"><rect x="2.5" y="2.5" width="19" height="19" rx="4"/><path d="M7.5 7.5h.1m4.4 4.5h.1m4.4-4.5h.1m-9.1 9h.1m8.9 0h.1" stroke-width="3.1"/></symbol>
+ <symbol id="pinI" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="2.8"/></symbol>
+ <symbol id="undoI" viewBox="0 0 24 24"><path d="m9 4-6 6 6 6M4 10h9a7 7 0 0 1 7 7v3"/></symbol>
+ <symbol id="goI" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+ <symbol id="sunI" viewBox="0 0 24 24"><path d="M2 16h20M4 20h16M6 16a6 6 0 1 1 12 0M12 3v3M3 7l2 2m16-2-2 2M1 12l1.5.5M23 12l-1.5.5"/></symbol>
+ <symbol id="viewI" viewBox="0 0 24 24"><path d="M2 12S6 5 12 5s10 7 10 7-4 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></symbol>
+</defs></svg>
+<main aria-label="幻想郷大絵図">
+ <canvas id="map" aria-label="幻想郷を巡るすごろくの立体盤面。矢印キーで移動、プラスとマイナスで拡大縮小。"></canvas>
+ <canvas id="overlay" aria-hidden="true"></canvas>
+ <div id="furniture" hidden>
+  <header class="plaque obstacle" id="heading">
+   <svg aria-hidden="true"><use href="#onmyo"/></svg>
+   <div><p>幻 想 バ ブ ル</p><h1>幻想郷大絵図</h1></div>
+  </header>
+  <nav id="nav" class="obstacle" aria-label="地図の操作">
+   <button id="browse" class="ink" aria-label="地名帳を開く" title="地名帳（/）"><i data-icon="search"></i><span>地名帳</span></button>
+   <button id="all" title="全景（M）" aria-label="全景"><i data-icon="map"></i><span>全景</span></button>
+   <button id="home" title="人里（H）" aria-label="人里に戻る"><i data-icon="home"></i><span>人里</span></button>
+   <button id="help" class="icon" title="遊び方（?）" aria-label="遊び方"><i data-icon="help"></i></button>
+  </nav>
+  <aside id="tools" class="obstacle" aria-label="視点の調整">
+   <button id="north" aria-label="北を上に戻す" title="北を上に戻す（N）"><div><small>北</small></div></button>
+   <div class="stack">
+    <button class="icon" id="near" aria-label="拡大" title="拡大（＋）"><i data-icon="plus"></i></button>
+    <button class="icon" id="far" aria-label="縮小" title="縮小（－）"><i data-icon="minus"></i></button>
+    <button class="icon" id="tilt" aria-label="傾きを切り替え" title="傾きを切り替え（T）"><i data-icon="tilt"></i></button>
+    <button class="icon" id="tags" aria-label="地名表示" aria-pressed="true" title="地名表示（L）"><i data-icon="tag"></i></button>
+    <button class="icon" id="journey" aria-label="夕景を巡る" title="夕景を巡る（P）"><i data-icon="sun"></i></button>
+    <button class="icon" id="clear" aria-label="鑑賞モード" title="鑑賞モード（F）"><i data-icon="view"></i></button>
+   </div>
+  </aside>
+  <div id="locator" class="obstacle">
+   <button id="miniOpen" aria-label="小地図を表示" aria-expanded="false" title="小地図（G）"><i data-icon="pin"></i><span id="district"></span></button>
+   <canvas id="mini" width="568" height="394" hidden aria-label="見たい場所を押して移動"></canvas>
+  </div>
+  <div id="legend" class="obstacle">
+   <span><b class="property"></b>物件</span><span><b class="event"></b>イベント</span><span><b class="gain"></b>無印</span><span><b class="hub"></b>大拠点</span>
+  </div>
+  <nav id="tour" aria-label="夕景を巡る" class="obstacle" hidden>
+   <button class="icon quiet" id="prevScene" aria-label="前の風景"><i data-icon="go"></i></button>
+   <div><small id="tourNo"></small><select aria-label="夕景の行き先" id="tourTitle"></select></div>
+   <button class="icon quiet" id="nextScene" aria-label="次の風景"><i data-icon="go"></i></button>
+   <button class="quiet" id="finishTour"><i data-icon="map"></i>盤面へ</button>
+  </nav>
+  <button id="trial" class="scarlet obstacle"><i data-icon="die"></i>移動を試す</button>
+  <section id="walk" class="folio obstacle" hidden aria-label="移動テスト">
+   <div class="row"><strong id="walkTitle">歩数を決める</strong><button id="restart" class="quiet" title="出発点に駒を戻す">広場へ</button><button id="center" class="quiet" title="駒の位置を見る"><i data-icon="pin"></i>現在地</button><button class="icon quiet" id="exitWalk" aria-label="移動テスト終了"><i data-icon="close"></i></button></div>
+   <p id="walkStatus" aria-live="polite"></p>
+   <select id="landingList" aria-label="止まれる場所から選ぶ" hidden></select>
+   <div id="hint" class="row" hidden><small id="hintPlace"></small><button id="advance" class="quiet" hidden></button></div>
+   <div id="numbers" class="row"><button value="1">1</button><button value="2">2</button><button value="3">3</button><button value="4">4</button><button value="5">5</button><button value="6">6</button><button class="scarlet icon" id="roll" aria-label="サイコロを振る" title="サイコロを振る"><i data-icon="die"></i></button></div>
+   <div id="steps" class="row" hidden><button id="reach" aria-pressed="false" title="残りの歩数でちょうど到着できるマスを表示">行き先</button><button id="abort">やり直す</button><button id="undo"><i data-icon="undo"></i>戻る</button><button id="accept" class="scarlet">決定</button></div>
+  </section>
+  <section id="card" class="folio obstacle" hidden>
+   <div class="row"><small id="cardTop"></small><button class="icon quiet" id="exitCard" aria-label="詳細を閉じる"><i data-icon="close"></i></button></div>
+   <h2 id="place"></h2><select id="inside" aria-label="この場所と周辺の案内" hidden></select>
+   <div id="citeTag" hidden></div>
+   <button id="plan" class="quiet"><i data-icon="map"></i><span id="planTitle"></span><i data-icon="go"></i></button>
+   <p id="note"></p>
+   <div class="row"><button id="from" class="ink"><i data-icon="die"></i>ここから試す</button><button id="follow" class="ink" hidden><i data-icon="die"></i>この道を試す</button><button id="showPlace" class="quiet" hidden>詳細に戻る</button><a id="source" target="_blank" rel="noopener noreferrer">THBWiki ↗</a></div>
+  </section>
+  <aside id="list" class="folio obstacle" hidden aria-label="地名帳">
+   <div class="row"><h2>地名帳</h2><small id="count"></small><button class="quiet icon" id="exitList" aria-label="地名帳を閉じる"><i data-icon="close"></i></button></div>
+   <label class="row" id="searchBox"><i data-icon="search"></i><input type="search" id="query" placeholder="地名・施設・別名" aria-label="地名・施設・別名を検索" autocomplete="off" spellcheck="false"></label>
+   <div class="row" id="filter"><button value="all" aria-pressed="true">全地域</button><button value="hubs" aria-pressed="false">13拠点</button><button value="other" aria-pressed="false">異世界ほか</button><button value="shops" aria-pressed="false">物件</button></div>
+   <div id="entries"></div>
+  </aside>
+ </div>
+ <button id="back" class="icon" title="操作に戻る" aria-label="操作に戻る" hidden><i data-icon="view"></i></button>
+ <dialog id="guide" class="folio">
+  <div class="row"><h2>絵図の歩き方</h2><button class="icon quiet" id="exitGuide" aria-label="閉じる"><i data-icon="close"></i></button></div>
+  <div class="caption">28地域　・　1,200マス　・　13の大拠点</div>
+  <h3>景色を見る</h3>
+  <p>ドラッグで移動。ホイールかピンチで拡大・縮小。右ドラッグか二本指の回転で方角を変えます。右ドラッグの上下で傾きも変わります。</p>
+  <p>「全景」で世界を見渡せます。左下の地名で小地図を開き、見たい場所を押すと、その土地へ移れます。地名とマスを押すと詳細が開きます。</p>
+  <p>右の太陽のボタンで「夕景を巡る」を開けます。地名を押して行き先を選ぶか、左右の矢印で景色を切り替え、地図の印で元の場所に戻れます。</p>
+  <p>地名帳では建物の中や周辺の見どころも探せます。案内の切り替えは同じマスに留まります。無印マスは何も起きません。</p><h3>道を試す</h3>
+  <p>中央広場から、または詳細の「ここから試す」で出発。歩数かサイコロを押し、光るマスを一歩ずつ選んで「決定」。直前のマスへは「戻る」で引き返せます。</p>
+  <p>あと2マス以上なら「行き先」で、ぴったり止まれるマスが光ります。光るマスか一覧からひとつ選ぶと、到着までの道筋を確認できます。「一歩ずつ」で元の選び方に戻せます。</p>
+  <p>行き先の詳細から「道を見る」を押すと現在地からの最短経路が出ます。「この道を試す」では、出目の範囲で道に沿って進めます。途中で別の道を選んでもかまいません。</p>
+  <p>ここでは移動だけを試せます。地形や道、店の配置にはゲーム用の創作を含みます。</p>
+  <h3>キー操作</h3>
+  <p>矢印で移動、＋／− で倍率、Q／E で回転、T で傾き、N で北、M で全景、H で人里、G で小地図、L で地名、P で夕景、F で鑑賞、/ で地名帳、Esc で閉じる。</p>
+ </dialog>
+ <div id="loading"><svg><use href="#onmyo"/></svg><h2>幻想郷大絵図</h2><p>盤面をひらいています…</p></div>
+</main>

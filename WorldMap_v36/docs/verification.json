@@ -1,0 +1,235 @@
+{
+  "motion": {
+    "arches": [
+      [
+        "inari",
+        1.6666666667219943e-05
+      ],
+      [
+        "torii",
+        3.151556383614138e-05
+      ],
+      [
+        "boundary",
+        1.8762002280688243e-05
+      ],
+      [
+        "moriya",
+        0.06269223599141337
+      ],
+      [
+        "barrier",
+        2.6494317311170033e-05
+      ],
+      [
+        "moonGate",
+        5.7745703597749335e-05
+      ],
+      [
+        "torifune",
+        5.0985227386520455e-05
+      ],
+      [
+        "out",
+        9.67542879010397e-06
+      ]
+    ],
+    "boundaryChecks": 36
+  },
+  "views": {
+    "Evening": 62,
+    "Hubs": 13
+  },
+  "stops": 1200,
+  "edges": 1415,
+  "roads": 578,
+  "shortConnections": {
+    "2": 26,
+    "3": 11
+  },
+  "unchangedFrom32": [
+    "xz",
+    "links",
+    "roadPlan",
+    "zones",
+    "outlines",
+    "spawns",
+    "hub"
+  ],
+  "planar": true,
+  "biconnected": true,
+  "kind": {
+    "start": 1,
+    "property": 39,
+    "event": 140,
+    "gain": 1020
+  },
+  "guide": 265,
+  "geometry": 861036,
+  "blender": {
+    "version": "5.3.0",
+    "collections": 11,
+    "cameras": 17,
+    "embedded_map_identical": true,
+    "vertices": 1200,
+    "edges": 1415,
+    "mesh_count": 53,
+    "triangles": 861036,
+    "sha256": "783692cbc1e9dedb7c178b308f065d78b94b33086ec72679631e8f6db4f8b5fc"
+  },
+  "visibility": {
+    "angle90": [],
+    "angle74": [],
+    "angle69": [],
+    "angle68": [],
+    "angle65": [],
+    "angle55": [
+      "night",
+      "temple",
+      "villa",
+      "j_old_041",
+      "j_pla_079",
+      "j_sun_092",
+      "school-j_vil_072-01",
+      "wind-moriya-02",
+      "moriya-sanct-01",
+      "kyutoW-j_old_045-01",
+      "ship-makai-02",
+      "watatsuki-j_moo_062-01",
+      "torifune-seven-01",
+      "school2-tokyo-04",
+      "bar-kyoto-02",
+      "capital-school2-04",
+      "summit-air-03",
+      "j_out_015-j_out_016-03",
+      "j_ani_036-aN-01",
+      "j_old_041-kyutoE-01",
+      "j_old_045-kyuto-01",
+      "j_old_046-old-01",
+      "j_hil_088-j_hil_089-01",
+      "j_out_102-j_out_103-01",
+      "j_out_102-j_out_103-02",
+      "j_out_102-j_out_103-03",
+      "j_out_104-j_out_105-01",
+      "j_out_159-j_out_160-01",
+      "j_old_169-j_old_128-01"
+    ],
+    "angle54": [
+      "night",
+      "temple",
+      "villa",
+      "j_pla_011",
+      "j_old_041",
+      "j_old_045",
+      "j_pla_079",
+      "j_sun_092",
+      "school-j_vil_072-01",
+      "inari-spring-01",
+      "wind-moriya-02",
+      "moriya-sanct-01",
+      "kyutoW-j_old_045-01",
+      "ship-makai-02",
+      "moonGate-watatsuki-05",
+      "watatsuki-j_moo_062-01",
+      "torifune-seven-01",
+      "out-j_out_039-01",
+      "school2-tokyo-04",
+      "bar-kyoto-02",
+      "renda-j_out_068-01",
+      "capital-school2-04",
+      "summit-air-03",
+      "j_out_015-j_out_016-03",
+      "j_ani_036-aN-01",
+      "j_old_041-kyutoE-01",
+      "j_old_045-kyuto-01",
+      "j_old_046-old-01",
+      "j_hil_088-j_hil_089-01",
+      "j_out_102-j_out_103-01",
+      "j_out_102-j_out_103-02",
+      "j_out_102-j_out_103-03",
+      "j_out_104-j_out_105-01",
+      "j_out_159-j_out_160-01",
+      "j_old_169-j_old_128-01"
+    ],
+    "angle74_all_360_headings": [],
+    "spawn_hits": [],
+    "angle45_hubs": [],
+    "gateHeadroom": 2.005,
+    "centralFountainSamples": 3,
+    "trailSamples": 8957,
+    "coveredSamples": 0,
+    "trailBlockers": []
+  },
+  "routes": {
+    "walks": 65264,
+    "landing_checks": 275225,
+    "exact_destinations_by_roll": [
+      2830,
+      4224,
+      6018,
+      8562,
+      12191,
+      16982
+    ],
+    "from_plaza": [
+      4,
+      8,
+      13,
+      26,
+      46,
+      65
+    ],
+    "ordered_pairs": 1440000,
+    "steps_checked": 46085228,
+    "no_immediate_return": 42400,
+    "diameter": 82
+  },
+  "UI": {
+    "offlineViews": {
+      "PC": [
+        1536,
+        960
+      ],
+      "Mobile": [
+        390,
+        844
+      ],
+      "Landscape": [
+        844,
+        390
+      ]
+    },
+    "errors": []
+  },
+  "printProof": {
+    "Atlas.png": {
+      "width": 7200,
+      "height": 5040,
+      "projected_labels": 180,
+      "verified_pixels_by_tile_type": {
+        "start": 1,
+        "property": 39,
+        "event": 127,
+        "gain": 1020,
+        "hub": 13
+      },
+      "tile_locations_verified": 1200,
+      "mismatches": 0
+    },
+    "Overview.png": {
+      "width": 1800,
+      "height": 1260,
+      "projected_labels": 180,
+      "verified_pixels_by_tile_type": {
+        "start": 1,
+        "property": 39,
+        "event": 127,
+        "gain": 1020,
+        "hub": 13
+      },
+      "tile_locations_verified": 1200,
+      "mismatches": 0
+    }
+  },
+  "packedDataMatches": true
+}

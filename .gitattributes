@@ -1,0 +1,5 @@
+# Preserve the exact artifact bytes checked by docs/SHA256SUMS.txt.
+WorldMap_v36/** -text
+*.glb binary
+*.blend binary
+*.png binary
