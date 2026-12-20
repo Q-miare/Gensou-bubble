@@ -1,0 +1,262 @@
+{
+  "motion": {
+    "arches": [
+      [
+        "inari",
+        1.6666666667219943e-05
+      ],
+      [
+        "torii",
+        3.151556383614138e-05
+      ],
+      [
+        "boundary",
+        1.8762002280688243e-05
+      ],
+      [
+        "moriya",
+        0.06269223599141337
+      ],
+      [
+        "barrier",
+        2.6494317311170033e-05
+      ],
+      [
+        "moonGate",
+        5.7745703597749335e-05
+      ],
+      [
+        "torifune",
+        5.0985227386520455e-05
+      ],
+      [
+        "out",
+        9.67542879010397e-06
+      ]
+    ],
+    "boundaryChecks": 36
+  },
+  "bedding": {
+    "stops": 1199,
+    "tiltedOverOneDegree": 1093,
+    "maximumDegrees": 26.105,
+    "pathSamples": 13780,
+    "maxTrackAboveBed": 0.69,
+    "medianTrackAboveBed": 0.101,
+    "baseCorners": 13008,
+    "unsupportedBaseCorners": 0,
+    "buriedSurfaceCorners": 0,
+    "planeError": 7.3e-05,
+    "roadVertices": 137478,
+    "roadVerticesInSoil": 27336
+  },
+  "views": {
+    "Evening": 62,
+    "Hubs": 13
+  },
+  "stops": 1200,
+  "edges": 1415,
+  "roads": 578,
+  "shortConnections": {
+    "2": 26,
+    "3": 11
+  },
+  "unchangedFrom32": [
+    "xz",
+    "links",
+    "roadPlan",
+    "zones",
+    "outlines",
+    "spawns",
+    "hub"
+  ],
+  "planar": true,
+  "biconnected": true,
+  "kind": {
+    "start": 1,
+    "property": 39,
+    "event": 140,
+    "gain": 1020
+  },
+  "guide": 265,
+  "geometry": 840572,
+  "blender": {
+    "version": "5.3.0",
+    "collections": 11,
+    "cameras": 17,
+    "embedded_map_identical": true,
+    "vertices": 1200,
+    "edges": 1415,
+    "mesh_count": 50,
+    "triangles": 840572,
+    "sha256": "b5dd0d3942a7e574669c47191ee21dbad132cb2f7c657e5b3bd16ec2d39ce700"
+  },
+  "visibility": {
+    "angle90": [],
+    "angle74": [],
+    "angle69": [],
+    "angle68": [],
+    "angle65": [],
+    "angle55": [
+      "temple",
+      "ellen",
+      "j_shr_002",
+      "j_pla_079",
+      "j_sun_092",
+      "school-j_vil_072-01",
+      "inari-spring-01",
+      "sundown-pharma-05",
+      "wind-moriya-02",
+      "kyutoW-j_old_045-01",
+      "ship-makai-01",
+      "ship-makai-02",
+      "oldM-ellen-03",
+      "oldShrine-ellen-01",
+      "doorS-dreamS-13",
+      "doorS-dreamS-14",
+      "doorS-dreamS-15",
+      "moonGate-watatsuki-04",
+      "moonGate-watatsuki-05",
+      "watatsuki-torifune-03",
+      "out-j_out_039-01",
+      "school2-tokyo-03",
+      "school2-tokyo-04",
+      "bar-kyoto-02",
+      "renda-j_out_068-01",
+      "renda-j_out_024-02",
+      "summit-air-03",
+      "j_out_015-j_out_016-01",
+      "j_old_042-deep-01",
+      "j_old_046-old-01",
+      "j_pla_079-canal-01",
+      "j_hil_088-j_hil_089-01",
+      "j_out_102-j_out_103-02",
+      "j_out_102-j_out_103-03",
+      "j_out_104-j_out_105-01"
+    ],
+    "angle54": [
+      "night",
+      "temple",
+      "bamboo",
+      "pharma",
+      "ellen",
+      "j_shr_002",
+      "j_pla_079",
+      "j_sun_092",
+      "school-j_vil_072-01",
+      "inari-spring-01",
+      "sundown-pharma-05",
+      "wind-moriya-02",
+      "kyutoW-j_old_045-01",
+      "ship-makai-01",
+      "ship-makai-02",
+      "oldM-ellen-03",
+      "oldShrine-ellen-01",
+      "doorS-dreamS-13",
+      "doorS-dreamS-14",
+      "doorS-dreamS-15",
+      "doorS-dreamS-16",
+      "moonGate-watatsuki-04",
+      "moonGate-watatsuki-05",
+      "watatsuki-j_moo_062-01",
+      "watatsuki-torifune-03",
+      "torifune-seven-01",
+      "out-j_out_039-01",
+      "school2-tokyo-03",
+      "school2-tokyo-04",
+      "bar-kyoto-02",
+      "renda-j_out_068-01",
+      "renda-j_out_024-02",
+      "capital-school2-02",
+      "summit-air-03",
+      "j_out_015-j_out_016-01",
+      "j_old_042-deep-01",
+      "j_old_046-old-01",
+      "j_pla_079-canal-01",
+      "j_hil_088-j_hil_089-01",
+      "j_out_102-j_out_103-02",
+      "j_out_102-j_out_103-03",
+      "j_out_104-j_out_105-01"
+    ],
+    "angle74_all_360_headings": [],
+    "spawn_hits": [],
+    "angle45_hubs": [],
+    "gateHeadroom": 2.005,
+    "centralFountainSamples": 3,
+    "trailSamples": 8957,
+    "coveredSamples": 0,
+    "trailBlockers": []
+  },
+  "routes": {
+    "walks": 65264,
+    "landing_checks": 275225,
+    "exact_destinations_by_roll": [
+      2830,
+      4224,
+      6018,
+      8562,
+      12191,
+      16982
+    ],
+    "from_plaza": [
+      4,
+      8,
+      13,
+      26,
+      46,
+      65
+    ],
+    "ordered_pairs": 1440000,
+    "steps_checked": 46085228,
+    "no_immediate_return": 42400,
+    "diameter": 82
+  },
+  "UI": {
+    "offlineViews": {
+      "PC": [
+        1536,
+        960
+      ],
+      "Mobile": [
+        390,
+        844
+      ],
+      "Landscape": [
+        844,
+        390
+      ]
+    },
+    "errors": []
+  },
+  "printProof": {
+    "Atlas.png": {
+      "width": 7200,
+      "height": 5040,
+      "projected_labels": 180,
+      "verified_pixels_by_tile_type": {
+        "start": 1,
+        "property": 39,
+        "event": 127,
+        "gain": 1020,
+        "hub": 13
+      },
+      "tile_locations_verified": 1200,
+      "mismatches": 0
+    },
+    "Overview.png": {
+      "width": 1800,
+      "height": 1260,
+      "projected_labels": 180,
+      "verified_pixels_by_tile_type": {
+        "start": 1,
+        "property": 39,
+        "event": 127,
+        "gain": 1020,
+        "hub": 13
+      },
+      "tile_locations_verified": 1200,
+      "mismatches": 0
+    }
+  },
+  "packedDataMatches": true
+}

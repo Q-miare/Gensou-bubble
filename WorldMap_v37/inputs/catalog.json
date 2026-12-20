@@ -1,0 +1,3700 @@
+{
+ "start": {
+  "id": "start",
+  "name": "人里・中央広場",
+  "ref": "人类村落",
+  "source": "https://thwiki.cc/%E4%BA%BA%E7%B1%BB%E6%9D%91%E8%90%BD",
+  "cite": "東方求聞史紀・東方鈴奈庵",
+  "note": "幻想郷の人間たちが集う都の中心広場です。龍神像の瞳の色でその日の天気が占えるそうですが、どうやら河童の細工だとか。",
+  "aliases": [
+   "人間の里",
+   "にんげんのさと",
+   "スタート",
+   "龍神像",
+   "竜神像",
+   "中央広場",
+   "ひとざと",
+   "ひとさと",
+   "人類村落",
+   "ちゅうおうひろば",
+   "りゅうじんぞう",
+   "人間の村"
+  ],
+  "kind": "start",
+  "zone": "village"
+ },
+ "pub": {
+  "id": "pub",
+  "name": "鯢呑亭",
+  "ref": "鲵吞亭",
+  "source": "https://thwiki.cc/%E9%B2%B5%E5%90%9E%E4%BA%AD",
+  "cite": "東方酔蝶華 第1話〜（蚕食鯢呑亭は第7・10話）",
+  "note": "奥野田美宵が看板娘を務める居酒屋です。深夜にはどうやら看板が切り替わり、妖怪たちの呑み処になるようで……？",
+  "aliases": [
+   "げいどんてい",
+   "鯢吞亭",
+   "蚕食鯢呑亭",
+   "すいちょうか",
+   "酔蝶華"
+  ],
+  "kind": "property",
+  "zone": "village"
+ },
+ "fire": {
+  "id": "fire",
+  "name": "火の見櫓",
+  "ref": "官方场景",
+  "source": "https://thwiki.cc/%E5%AE%98%E6%96%B9%E5%9C%BA%E6%99%AF",
+  "cite": "東方酔蝶華 第19話ほか",
+  "note": "鯢呑亭の近くにそびえる高い見張り櫓です。落雷で壊れた後、守矢神社の手によって避雷針つきで建て直されたそうですよ。",
+  "aliases": [
+   "火警塔",
+   "ひのみやぐら"
+  ],
+  "kind": "event",
+  "zone": "village"
+ },
+ "school": {
+  "id": "school",
+  "name": "寺子屋",
+  "ref": "寺子屋",
+  "source": "https://thwiki.cc/%E5%AF%BA%E5%AD%90%E5%B1%8B",
+  "cite": "東方求聞史紀・東方鈴奈庵",
+  "note": "上白沢慧音が里の子どもたちに読み書きや算盤を教える学び舎です。ときどき妖怪もこっそり紛れ込んで学んでいるとか。",
+  "aliases": [
+   "上白沢慧音",
+   "てらこや",
+   "稗田寺子屋"
+  ],
+  "kind": "event",
+  "zone": "village"
+ },
+ "hieda": {
+  "id": "hieda",
+  "name": "稗田邸",
+  "ref": "稗田邸",
+  "source": "https://thwiki.cc/%E7%A8%97%E7%94%B0%E9%82%B8",
+  "cite": "東方鈴奈庵・東方香霖堂 第20話",
+  "note": "御阿礼之子を代々継ぐ名門・稗田家の大きな屋敷です。長い廊下と美しい庭を囲む立派な塀が、里の中でもひときわ目を引きます。",
+  "aliases": [
+   "稗田阿求",
+   "ひえだてい",
+   "ひえだけ",
+   "稗田家"
+  ],
+  "kind": "event",
+  "zone": "village"
+ },
+ "soba": {
+  "id": "soba",
+  "name": "蕎麦屋",
+  "ref": "人类村落",
+  "source": "https://thwiki.cc/%E4%BA%BA%E7%B1%BB%E6%9D%91%E8%90%BD",
+  "cite": "東方茨歌仙 第32話",
+  "note": "里の西寄りの通りに暖簾を掲げる蕎麦屋です。妖怪の山や湖へ向かう旅人たちが、腹ごしらえに立ち寄っていきます。",
+  "kind": "property",
+  "zone": "village"
+ },
+ "kiri": {
+  "id": "kiri",
+  "name": "霧雨家の店",
+  "ref": "人类村落",
+  "source": "https://thwiki.cc/%E4%BA%BA%E7%B1%BB%E6%9D%91%E8%90%BD",
+  "cite": "東方香霖堂 第20話",
+  "note": "魔法の森の魔理沙とは別に、いまも里で商いを続ける霧雨の本家です。歴史ある道具屋として里の暮らしを支えています。",
+  "aliases": [
+   "霧雨の実家",
+   "霧雨道具店",
+   "霧雨家",
+   "霧雨邸",
+   "きりさめ"
+  ],
+  "kind": "property",
+  "zone": "village"
+ },
+ "sweet": {
+  "id": "sweet",
+  "name": "甘味茶屋",
+  "ref": "人类村落",
+  "source": "https://thwiki.cc/%E4%BA%BA%E7%B1%BB%E6%9D%91%E8%90%BD",
+  "cite": "東方鈴奈庵 第13話",
+  "note": "通りに甘い香りが漂う里の茶屋です。買い物の合間に一息つく町人たちで、昼間から賑わっているようです。",
+  "kind": "property",
+  "zone": "village"
+ },
+ "dango": {
+  "id": "dango",
+  "name": "団子屋",
+  "ref": "人类村落",
+  "source": "https://thwiki.cc/%E4%BA%BA%E7%B1%BB%E6%9D%91%E8%90%BD",
+  "cite": "東方茨歌仙 第12話",
+  "note": "運河に近い角で湯気を立てる団子屋です。竹林へ向かう道すがら、つい串を手に取ってしまう名物処だとか。",
+  "kind": "property",
+  "zone": "village"
+ },
+ "suzu": {
+  "id": "suzu",
+  "name": "鈴奈庵",
+  "ref": "铃奈庵",
+  "source": "https://thwiki.cc/%E9%93%83%E5%A5%88%E5%BA%B5",
+  "cite": "東方鈴奈庵 第1話〜（文文。新聞販売は第33話）",
+  "note": "本居小鈴が店番をする貸本屋です。外の世界から流れ着いた本だけでなく、なにやら危うげな妖魔本まで並んでいるようですよ。",
+  "aliases": [
+   "本居小鈴",
+   "貸本屋",
+   "すずなあん",
+   "鈴奈庵の貸本屋"
+  ],
+  "kind": "property",
+  "zone": "village"
+ },
+ "salt": {
+  "id": "salt",
+  "name": "塩屋敷",
+  "ref": "官方场景",
+  "source": "https://thwiki.cc/%E5%AE%98%E6%96%B9%E5%9C%BA%E6%99%AF",
+  "cite": "東方鈴奈庵",
+  "note": "里でも指折りの豪商・塩屋の大旦那が構える大きな屋敷です。重厚な門構えから、その羽振りの良さがうかがえます。",
+  "aliases": [
+   "塩屋の大屋敷",
+   "しおやしき"
+  ],
+  "kind": "property",
+  "zone": "village"
+ },
+ "wash": {
+  "id": "wash",
+  "name": "足洗邸",
+  "ref": "官方场景",
+  "source": "https://thwiki.cc/%E5%AE%98%E6%96%B9%E5%9C%BA%E6%99%AF",
+  "cite": "東方鈴奈庵",
+  "note": "里のはずれに佇む古い空き家です。天井から巨大な足が降りてくるという噂がありますが、実は河童の秘密倉庫なのだとか。",
+  "aliases": [
+   "足洗屋敷",
+   "あしあらいてい",
+   "河童の倉庫"
+  ],
+  "kind": "event",
+  "zone": "village"
+ },
+ "fisher": {
+  "id": "fisher",
+  "name": "運松の庵",
+  "ref": "官方场景",
+  "source": "https://thwiki.cc/%E5%AE%98%E6%96%B9%E5%9C%BA%E6%99%AF",
+  "cite": "東方茨歌仙",
+  "note": "釣り好きの老人・運松翁が暮らす、水辺に近い静かな住まいです。軒先にはいつも釣り道具が並んでいるようです。",
+  "aliases": [
+   "運松翁",
+   "運松庵"
+  ],
+  "kind": "property",
+  "zone": "village"
+ },
+ "inari": {
+  "id": "inari",
+  "name": "稲荷の祠",
+  "ref": "官方场景",
+  "source": "https://thwiki.cc/%E5%AE%98%E6%96%B9%E5%9C%BA%E6%99%AF",
+  "cite": "東方鈴奈庵",
+  "note": "道端に佇む小さな稲荷の社です。像に巻いた布を長く置いておくと、不思議な力が宿るという話があります。",
+  "aliases": [
+   "稲荷祠",
+   "聴耳頭巾",
+   "お稲荷さん"
+  ],
+  "kind": "event",
+  "zone": "plain"
+ },
+ "canal": {
+  "id": "canal",
+  "name": "柳の運河",
+  "ref": "柳之运河",
+  "source": "https://thwiki.cc/%E6%9F%B3%E4%B9%8B%E8%BF%90%E6%B2%B3",
+  "cite": "東方輝針城 1面ほか",
+  "note": "石畳の護岸に柳が揺れる、里の外縁を巡る運河です。夜更けになると、人目を避けた妖怪がふらりと現れるのだとか。",
+  "aliases": [
+   "やなぎのうんが"
+  ],
+  "kind": "event",
+  "zone": "plain"
+ },
+ "dorm": {
+  "id": "dorm",
+  "name": "ヤマネの祠",
+  "ref": "官方场景",
+  "source": "https://thwiki.cc/%E5%AE%98%E6%96%B9%E5%9C%BA%E6%99%AF",
+  "cite": "東方茨歌仙",
+  "note": "落雷で裂けた木の中から無事に生き延びたヤマネを祀る祠です。里の人々は火除けのご利益を願って手を合わせています。",
+  "aliases": [
+   "山鼠の祠"
+  ],
+  "kind": "event",
+  "zone": "plain"
+ },
+ "paddy": {
+  "id": "paddy",
+  "name": "里の水田と水路",
+  "ref": "人类村落",
+  "source": "https://thwiki.cc/%E4%BA%BA%E7%B1%BB%E6%9D%91%E8%90%BD",
+  "cite": "東方酔蝶華 第22話",
+  "note": "里の外に広がる水田と用水路です。穏やかな田園風景の向こうに、里の屋根並みが望めます。",
+  "aliases": [
+   "田畑",
+   "用水路の水門"
+  ],
+  "kind": "event",
+  "zone": "plain"
+ },
+ "jizo": {
+  "id": "jizo",
+  "name": "道端の地蔵",
+  "ref": "人类村落",
+  "source": "https://thwiki.cc/%E4%BA%BA%E7%B1%BB%E6%9D%91%E8%90%BD",
+  "cite": "東方鈴奈庵・東方茨歌仙",
+  "note": "街道の脇で旅人を見守る石地蔵です。この先から霧が濃くなり、いよいよ妖怪たちの領分に入っていきます。",
+  "kind": "event",
+  "zone": "plain"
+ },
+ "grass": {
+  "id": "grass",
+  "name": "里の草原",
+  "ref": "人类村落",
+  "source": "https://thwiki.cc/%E4%BA%BA%E7%B1%BB%E6%9D%91%E8%90%BD",
+  "cite": "東方酔蝶華 第75話",
+  "note": "人間の里と魔法の森の間に広がる草地です。里の灯りを背に、森の湿った風が吹いてきます。",
+  "kind": "event",
+  "zone": "plain"
+ },
+ "tanuki": {
+  "id": "tanuki",
+  "name": "妖怪狸の森",
+  "ref": "妖怪狸森林",
+  "source": "https://thwiki.cc/%E5%A6%96%E6%80%AA%E7%8B%B8%E6%A3%AE%E6%9E%97",
+  "cite": "東方深秘録・東方鈴奈庵 第14話",
+  "note": "満月の夜に狸囃子が響くという、妖怪狸たちの森です。うっかり迷い込むと、宴会に巻き込まれてしまうかもしれません。",
+  "aliases": [
+   "二ッ岩マミゾウ",
+   "ようかいだぬきのもり",
+   "二ツ岩マミゾウ"
+  ],
+  "kind": "event",
+  "zone": "plain"
+ },
+ "cuke": {
+  "id": "cuke",
+  "name": "胡瓜畑",
+  "ref": "官方场景",
+  "source": "https://thwiki.cc/%E5%AE%98%E6%96%B9%E5%9C%BA%E6%99%AF",
+  "cite": "東方求聞口授・公式設定",
+  "note": "河童たちが立体栽培まで取り入れて営む、本格的な胡瓜の農園です。工場まで併設されているとは、ずいぶんハイテクですね。",
+  "aliases": [
+   "キュウリ畑"
+  ],
+  "kind": "property",
+  "zone": "plain"
+ },
+ "beast": {
+  "id": "beast",
+  "name": "妖怪獣道",
+  "ref": "妖怪兽道",
+  "source": "https://thwiki.cc/%E5%A6%96%E6%80%AA%E5%85%BD%E9%81%93",
+  "cite": "東方永夜抄 1〜2面・東方求聞史紀",
+  "note": "里と博麗神社を結ぶ、薄暗い木立の参道です。日が落ちると妖怪がうろつくため、人間は足早に通り抜けるそうです。",
+  "aliases": [
+   "ようかいけものみち"
+  ],
+  "kind": "event",
+  "zone": "shrine"
+ },
+ "torii": {
+  "id": "torii",
+  "name": "博麗の大鳥居",
+  "ref": "博丽神社",
+  "source": "https://thwiki.cc/%E5%8D%9A%E4%B8%BD%E7%A5%9E%E7%A4%BE",
+  "cite": "東方紅魔郷〜各作品",
+  "note": "紅い大鳥居が立つ、博麗神社への入口です。この先には幻想郷と外の世界を隔てる結界が迫っています。",
+  "aliases": [
+   "鳥居"
+  ],
+  "kind": "event",
+  "zone": "shrine"
+ },
+ "hakurei": {
+  "id": "hakurei",
+  "name": "博麗神社",
+  "ref": "博丽神社",
+  "source": "https://thwiki.cc/%E5%8D%9A%E4%B8%BD%E7%A5%9E%E7%A4%BE",
+  "cite": "東方紅魔郷〜最新作・書籍全般",
+  "note": "幻想郷の東の境に建つ、博麗霊夢の神社です。いつも参拝客が少なく賽銭箱は軽めだそうですが、宴会だけは賑やかなのだとか。",
+  "aliases": [
+   "博麗霊夢",
+   "はくれいじんじゃ",
+   "博麗神社倒壊",
+   "崩壊した博麗神社",
+   "博麗大社",
+   "はくれい",
+   "霊夢"
+  ],
+  "kind": "event",
+  "zone": "shrine"
+ },
+ "boundary": {
+  "id": "boundary",
+  "name": "博麗大結界",
+  "ref": "东方萃梦想/场景",
+  "source": "https://thwiki.cc/%E4%B8%9C%E6%96%B9%E8%90%83%E6%A2%A6%E6%83%B3/%E5%9C%BA%E6%99%AF",
+  "cite": "東方萃夢想・東方求聞史紀",
+  "note": "常識と非常識を分かつ、幻想郷の果ての結界です。向こう側には、見知ったはずの外の世界がうっすらと霞んでいます。",
+  "aliases": [
+   "博麗神社・境界",
+   "はくれいだいけっかい",
+   "博麗神社境界"
+  ],
+  "kind": "event",
+  "zone": "shrine"
+ },
+ "fairy": {
+  "id": "fairy",
+  "name": "三妖精の家・新居",
+  "ref": "三妖精的家",
+  "source": "https://thwiki.cc/%E4%B8%89%E5%A6%96%E7%B2%BE%E7%9A%84%E5%AE%B6",
+  "cite": "東方三月精",
+  "note": "博麗神社のそばの大木に構えられた、光の三妖精たちの新しい住処です。今日もいたずらの相談でもしているのでしょうか。",
+  "aliases": [
+   "大木の家",
+   "三月精",
+   "サニーミルク",
+   "ルナチャイルド",
+   "スターサファイア"
+  ],
+  "kind": "event",
+  "zone": "shrine"
+ },
+ "eastSpring": {
+  "id": "eastSpring",
+  "name": "博麗神社の間欠泉",
+  "ref": "间歇泉",
+  "source": "https://thwiki.cc/%E9%97%B4%E6%AD%87%E6%B3%89",
+  "cite": "東方地霊殿 エンディング",
+  "note": "神社の近くにぽつんと湧いた間欠泉です。地底の騒動の名残で、ときおり温かい湯気が立ち昇ります。",
+  "aliases": [
+   "地霊殿"
+  ],
+  "kind": "event",
+  "zone": "shrine"
+ },
+ "change": {
+  "id": "change",
+  "name": "異変の神社",
+  "ref": "东方深秘录/场景",
+  "source": "https://thwiki.cc/%E4%B8%9C%E6%96%B9%E6%B7%B1%E7%A7%98%E5%BD%95/%E5%9C%BA%E6%99%AF",
+  "cite": "東方深秘録",
+  "note": "都市伝説異変のさなかに姿を変えた、どこか怪しげな境内の風景です。普段ののどかな神社とは空気が違いますね。",
+  "aliases": [
+   "異変神社"
+  ],
+  "kind": "event",
+  "zone": "shrine"
+ },
+ "night": {
+  "id": "night",
+  "name": "夜桜怪道",
+  "ref": "夜樱怪道",
+  "source": "https://thwiki.cc/%E5%A4%9C%E6%A8%B1%E6%80%AA%E9%81%93",
+  "cite": "妖精大戦争",
+  "note": "妖しい桜と赤い花に囲まれた幻想的な道です。昼と夜でまったく別の顔を見せるのだとか。",
+  "kind": "event",
+  "zone": "shrine"
+ },
+ "purple": {
+  "id": "purple",
+  "name": "八雲紫の家",
+  "ref": "八云紫的家",
+  "source": "https://thwiki.cc/%E5%85%AB%E4%BA%91%E7%B4%AB%E7%9A%84%E5%AE%B6",
+  "cite": "東方鈴奈庵 第4・43話・東方獣王園",
+  "note": "幻想郷と外の世界の境目に建つとされる、八雲紫の古い屋敷です。中には外の世界の品々がたくさん置かれているようですよ。",
+  "aliases": [
+   "八雲邸"
+  ],
+  "kind": "event",
+  "zone": "shrine"
+ },
+ "kourin": {
+  "id": "kourin",
+  "name": "香霖堂",
+  "ref": "香霖堂",
+  "source": "https://thwiki.cc/%E9%A6%99%E9%9C%96%E5%A0%82",
+  "cite": "東方香霖堂 毎話・東方深秘録・東方鈴奈庵 第26話",
+  "note": "魔法の森の入口に構える、森近霖之助の古道具屋です。外の世界から流れ着いた品が並びますが、店主はあまり売る気がないようで……？",
+  "aliases": [
+   "森近霖之助",
+   "こうりんどう"
+  ],
+  "kind": "property",
+  "zone": "forest"
+ },
+ "magic": {
+  "id": "magic",
+  "name": "魔法の森",
+  "ref": "魔法森林",
+  "source": "https://thwiki.cc/%E9%AD%94%E6%B3%95%E6%A3%AE%E6%9E%97",
+  "cite": "東方妖妖夢 3面・東方天空璋 4面・東方緋想天",
+  "note": "霧と色とりどりの茸に包まれた、湿度の高い深い森です。普通の人間には少し毒気が強すぎるので、長居は禁物ですね。",
+  "aliases": [
+   "まほうのもり"
+  ],
+  "kind": "event",
+  "zone": "forest"
+ },
+ "mari": {
+  "id": "mari",
+  "name": "霧雨魔法店",
+  "ref": "雾雨邸",
+  "source": "https://thwiki.cc/%E9%9B%BE%E9%9B%A8%E9%82%B8",
+  "cite": "東方妖妖夢・東方萃夢想・東方緋想天",
+  "note": "魔法使い・霧雨魔理沙の住まい兼お店です。玄関先まで拾い集めた道具や魔導書があふれているとか。",
+  "aliases": [
+   "霧雨邸",
+   "魔理沙の家",
+   "霧雨魔理沙",
+   "きりさめまほうてん"
+  ],
+  "kind": "property",
+  "zone": "forest"
+ },
+ "alice": {
+  "id": "alice",
+  "name": "マーガトロイド邸",
+  "ref": "玛格特洛依德邸",
+  "source": "https://thwiki.cc/%E7%8E%9B%E6%A0%BC%E7%89%B9%E6%B4%9B%E4%BE%9D%E5%BE%B7%E9%82%B8",
+  "cite": "東方妖妖夢・東方萃夢想・東方緋想天",
+  "note": "アリス・マーガトロイドと無数の人形が暮らす洋館です。窓辺から誰かの視線を感じたら、たぶん人形たちの仕業ですね。",
+  "aliases": [
+   "人形の森",
+   "アリスの家",
+   "アリス邸",
+   "にんぎょうのもり",
+   "アリス・マーガトロイド"
+  ],
+  "kind": "event",
+  "zone": "forest"
+ },
+ "oldfairy": {
+  "id": "oldfairy",
+  "name": "三妖精の家・旧居",
+  "ref": "三妖精的家",
+  "source": "https://thwiki.cc/%E4%B8%89%E5%A6%96%E7%B2%BE%E7%9A%84%E5%AE%B6",
+  "cite": "東方三月精",
+  "note": "光の三妖精が博麗神社の近くへ引っ越す前に住んでいた古い大木です。いまも森の奥にひっそりと残っています。",
+  "kind": "event",
+  "zone": "forest"
+ },
+ "haunt": {
+  "id": "haunt",
+  "name": "幽霊洋館",
+  "ref": "官方场景",
+  "source": "https://thwiki.cc/%E5%AE%98%E6%96%B9%E5%9C%BA%E6%99%AF",
+  "cite": "東方三月精",
+  "note": "魔法の森の奥に佇む、いかにも怪しげな洋館です。霧の湖の廃洋館とはまた別の建物なのだとか。",
+  "aliases": [
+   "ゆうれいようかん",
+   "プリズムリバー"
+  ],
+  "kind": "event",
+  "zone": "forest"
+ },
+ "larva": {
+  "id": "larva",
+  "name": "ラルバの冬眠場所",
+  "ref": "官方场景",
+  "source": "https://thwiki.cc/%E5%AE%98%E6%96%B9%E5%9C%BA%E6%99%AF",
+  "cite": "東方天空璋",
+  "note": "春を待つアゲハ蝶の妖精が羽を休める、静かな森の木陰です。",
+  "aliases": [
+   "エタニティラルバ"
+  ],
+  "kind": "event",
+  "zone": "forest"
+ },
+ "signal": {
+  "id": "signal",
+  "name": "電波塔",
+  "ref": "官方场景",
+  "source": "https://thwiki.cc/%E5%AE%98%E6%96%B9%E5%9C%BA%E6%99%AF",
+  "cite": "東方三月精",
+  "note": "森の木々を突き抜けて立つ、どこか場違いな鉄塔です。外の世界から迷い込んだ名残なのでしょうか。",
+  "aliases": [
+   "信号塔",
+   "鉄塔"
+  ],
+  "kind": "event",
+  "zone": "forest"
+ },
+ "chirei": {
+  "id": "chirei",
+  "name": "地霊虹洞",
+  "ref": "地灵虹洞",
+  "source": "https://thwiki.cc/%E5%9C%B0%E7%81%B5%E8%99%B9%E6%B4%9E",
+  "cite": "東方剛欲異聞 2面",
+  "note": "魔法の森から地底へと通じる古い洞穴です。奥からはかすかに地底の熱い風が吹いてきます。",
+  "aliases": [
+   "ちれいこうどう",
+   "剛欲異聞"
+  ],
+  "kind": "event",
+  "zone": "forest"
+ },
+ "pond": {
+  "id": "pond",
+  "name": "置いてけ堀",
+  "ref": "置行堀",
+  "source": "https://thwiki.cc/%E7%BD%AE%E8%A1%8C%E5%A0%80",
+  "cite": "東方茨歌仙 第22話・東方鈴奈庵 第14話",
+  "note": "森のはずれに水をたたえる不思議な池です。魚を釣って帰ろうとすると、背後から「置いてけ」と声がするらしいですよ。",
+  "aliases": [
+   "置行堀",
+   "万歳楽",
+   "おいてけぼり"
+  ],
+  "kind": "event",
+  "zone": "forest"
+ },
+ "saishi": {
+  "id": "saishi",
+  "name": "再思の道",
+  "ref": "再思之道",
+  "source": "https://thwiki.cc/%E5%86%8D%E6%80%9D%E4%B9%8B%E9%81%93",
+  "cite": "東方花映塚 8面",
+  "note": "魔法の森の向こうに続く、一面の彼岸花が咲き乱れる道です。うっかり足を踏み入れると、そのまま帰れなくなるという噂も。",
+  "aliases": [
+   "さいしのみち",
+   "再思の途"
+  ],
+  "kind": "event",
+  "zone": "border"
+ },
+ "muenzuka": {
+  "id": "muenzuka",
+  "name": "無縁塚",
+  "ref": "无缘塚",
+  "source": "https://thwiki.cc/%E6%97%A0%E7%BC%98%E5%A1%9A",
+  "cite": "東方花映塚・東方求聞史紀",
+  "note": "外の世界の落とし物が流れ着く、墓石の見えない寂しい墓地です。紫の桜の下に咲く彼岸花が、妙に美しい場所ですね。",
+  "aliases": [
+   "むえんづか",
+   "むえんずか",
+   "六十年周期"
+  ],
+  "kind": "event",
+  "zone": "border"
+ },
+ "spring": {
+  "id": "spring",
+  "name": "春の小径",
+  "ref": "春之小径",
+  "source": "https://thwiki.cc/%E6%98%A5%E4%B9%8B%E5%B0%8F%E5%BE%84",
+  "cite": "妖精大戦争",
+  "note": "桜と足元の赤い花々が咲き誇る、うららかな小道です。歩くだけで春の陽気に誘われてしまいそうですね。",
+  "kind": "event",
+  "zone": "border"
+ },
+ "phantom": {
+  "id": "phantom",
+  "name": "幻草原",
+  "ref": "幻草原",
+  "source": "https://thwiki.cc/%E5%B9%BB%E8%8D%89%E5%8E%9F",
+  "cite": "東方花映塚",
+  "note": "幻想郷のどこかに広がるとされる、色とりどりの花と三つ葉の草原です。夢うつつに迷い込んだような心地がします。",
+  "aliases": [
+   "まぼろしそうげん"
+  ],
+  "kind": "event",
+  "zone": "border"
+ },
+ "cem": {
+  "id": "cem",
+  "name": "大樹のある墓地",
+  "ref": "东方萃梦想/场景",
+  "source": "https://thwiki.cc/%E4%B8%9C%E6%96%B9%E8%90%83%E6%A2%A6%E6%83%B3/%E5%9C%BA%E6%99%AF",
+  "cite": "東方萃夢想",
+  "note": "大きな古木が枝を広げる静かな墓地です。命蓮寺の墓地とはまた違う、ひっそりとした空気が流れています。",
+  "aliases": [
+   "大木のある墓地"
+  ],
+  "kind": "event",
+  "zone": "border"
+ },
+ "mist": {
+  "id": "mist",
+  "name": "霧の湖",
+  "ref": "雾之湖",
+  "source": "https://thwiki.cc/%E9%9B%BE%E4%B9%8B%E6%B9%96",
+  "cite": "東方紅魔郷 2〜3面・東方花映塚・東方非想天則",
+  "note": "妖怪の山から冷たい水が流れ込む、いつも白い霧に包まれた湖です。湖畔を歩くと、氷の妖精たちの賑やかな声が聞こえてきます。",
+  "aliases": [
+   "霧の湖畔",
+   "きりのみずうみ",
+   "霧の湖辺"
+  ],
+  "kind": "event",
+  "zone": "lake"
+ },
+ "ice": {
+  "id": "ice",
+  "name": "チルノの家",
+  "ref": "官方场景",
+  "source": "https://thwiki.cc/%E5%AE%98%E6%96%B9%E5%9C%BA%E6%99%AF",
+  "cite": "東方三月精",
+  "note": "霧の湖の東岸に建つ、氷塊を積み上げた丸い家です。夏でも溶けないのは、妖精の冷気のおかげなのでしょうか。",
+  "aliases": [
+   "氷の妖精",
+   "氷精",
+   "チルノ"
+  ],
+  "kind": "event",
+  "zone": "lake"
+ },
+ "scarlet": {
+  "id": "scarlet",
+  "name": "紅魔館",
+  "ref": "红魔馆",
+  "source": "https://thwiki.cc/%E7%BA%A2%E9%AD%94%E9%A6%86",
+  "cite": "東方紅魔郷 3面後半〜EX・東方萃夢想・東方緋想天",
+  "note": "霧の湖のほとりにそびえる深紅の洋館です。窓が少ないのは、主である吸血鬼が日光を嫌うからだそうですよ。",
+  "aliases": [
+   "紅魔館ホール",
+   "レミリア",
+   "こうまかん",
+   "紅魔郷",
+   "紅魔館大広間",
+   "レミリア・スカーレット"
+  ],
+  "kind": "event",
+  "zone": "lake"
+ },
+ "clock": {
+  "id": "clock",
+  "name": "紅魔館時計塔",
+  "ref": "红魔馆",
+  "source": "https://thwiki.cc/%E7%BA%A2%E9%AD%94%E9%A6%86",
+  "cite": "東方萃夢想・東方緋想天・東方非想天則",
+  "note": "紅魔館の屋根高くにそびえる時計塔です。ときどき時間が止まったかのように静まり返ることがあるのだとか。",
+  "aliases": [
+   "紅魔館時計台",
+   "とけいとう",
+   "十六夜咲夜"
+  ],
+  "kind": "event",
+  "zone": "lake"
+ },
+ "library": {
+  "id": "library",
+  "name": "紅魔館大図書館",
+  "ref": "红魔馆大图书馆",
+  "source": "https://thwiki.cc/%E7%BA%A2%E9%AD%94%E9%A6%86%E5%A4%A7%E5%9B%BE%E4%B9%A6%E9%A6%86",
+  "cite": "東方紅魔郷 4面・東方萃夢想・東方緋想天",
+  "note": "紅魔館の地下に広がる、気が遠くなるほど蔵書の多い大図書館です。パチュリーが本に埋もれて研究を続けているそうですよ。",
+  "aliases": [
+   "魔法の図書館",
+   "大図書室",
+   "パチュリー",
+   "魔法図書館",
+   "ヴワル"
+  ],
+  "kind": "event",
+  "zone": "lake"
+ },
+ "ruin": {
+  "id": "ruin",
+  "name": "廃洋館",
+  "ref": "官方场景",
+  "source": "https://thwiki.cc/%E5%AE%98%E6%96%B9%E5%9C%BA%E6%99%AF",
+  "cite": "東方妖々夢・東方求聞史紀",
+  "note": "湖から少し離れた静かな廃墟です。夜になると、誰もいないはずの館から陽気な演奏が聞こえてくるのだとか。",
+  "aliases": [
+   "騒霊屋敷",
+   "プリズムリバー"
+  ],
+  "kind": "event",
+  "zone": "lake"
+ },
+ "mountain": {
+  "id": "mountain",
+  "name": "妖怪の山",
+  "ref": "妖怪之山",
+  "source": "https://thwiki.cc/%E5%A6%96%E6%80%AA%E4%B9%8B%E5%B1%B1",
+  "cite": "東方風神録・東方緋想天・東方非想天則",
+  "note": "天狗と河童が独自の社会を築く、幻想郷随一の高山です。よそ者が無断で登ると、すぐに見張りの天狗に囲まれるそうですよ。",
+  "aliases": [
+   "山頂",
+   "ようかいのやま",
+   "妖怪の山山頂"
+  ],
+  "kind": "event",
+  "zone": "mtn"
+ },
+ "fall": {
+  "id": "fall",
+  "name": "九天の滝",
+  "ref": "九天瀑布",
+  "source": "https://thwiki.cc/%E4%B9%9D%E5%A4%A9%E7%80%91%E5%B8%83",
+  "cite": "東方風神録 4面前半・東方茨歌仙 第38話",
+  "note": "山の中腹から轟音とともに落ちる大瀑布です。滝の向こうからは天狗たちの厳重な警戒域に入ります。",
+  "aliases": [
+   "きゅうてんのたき",
+   "九天瀑布"
+  ],
+  "kind": "event",
+  "zone": "mtn"
+ },
+ "valley": {
+  "id": "valley",
+  "name": "未踏の渓谷",
+  "ref": "阻绝人迹的溪谷",
+  "source": "https://thwiki.cc/%E9%98%BB%E7%BB%9D%E4%BA%BA%E8%BF%B9%E7%9A%84%E6%BA%AA%E8%B0%B7",
+  "cite": "東方風神録 3面・東方獣王園",
+  "note": "河童たちが暮らす、人跡未踏の険しい渓谷です。岩場のあちこちから奇妙な機械音が響いてきます。",
+  "aliases": [
+   "みとうのけいこく"
+  ],
+  "kind": "event",
+  "zone": "mtn"
+ },
+ "frog": {
+  "id": "frog",
+  "name": "大蝦蟇の池",
+  "ref": "大蛤蟆之池",
+  "source": "https://thwiki.cc/%E5%A4%A7%E8%9B%A4%E8%9F%86%E4%B9%8B%E6%B1%A0",
+  "cite": "東方花映塚・東方求聞史紀",
+  "note": "妖怪の山の中腹に水をたたえる静かな池です。巨大な蝦蟇が棲み着いていて、うっかり近づくと睨まれてしまうとか。",
+  "aliases": [
+   "大ガマの池",
+   "おおがまのいけ"
+  ],
+  "kind": "event",
+  "zone": "mtn"
+ },
+ "tengu": {
+  "id": "tengu",
+  "name": "天狗の集落",
+  "ref": "官方场景",
+  "source": "https://thwiki.cc/%E5%AE%98%E6%96%B9%E5%9C%BA%E6%99%AF",
+  "cite": "東方求聞史紀・東方文花帖",
+  "note": "険しい尾根に築かれた天狗たちの拠点です。新聞の印刷から山の警備まで、驚くほど統率が取れているようです。",
+  "aliases": [
+   "天狗の里",
+   "てんぐのさと",
+   "射命丸文",
+   "姫海棠はたて"
+  ],
+  "kind": "property",
+  "zone": "mtn"
+ },
+ "wind": {
+  "id": "wind",
+  "name": "風神の湖",
+  "ref": "风神之湖",
+  "source": "https://thwiki.cc/%E9%A3%8E%E7%A5%9E%E4%B9%8B%E6%B9%96",
+  "cite": "東方風神録 6面・東方紺珠伝 2面・東方酔蝶華 第13話",
+  "note": "外の世界から神社ごと移ってきたという、山上の神秘的な湖です。清らかな風が湖面を吹き渡ります。",
+  "aliases": [
+   "八坂の湖",
+   "ふうじんのみずうみ"
+  ],
+  "kind": "event",
+  "zone": "mtn"
+ },
+ "moriya": {
+  "id": "moriya",
+  "name": "守矢神社",
+  "ref": "守矢神社",
+  "source": "https://thwiki.cc/%E5%AE%88%E7%9F%A2%E7%A5%9E%E7%A4%BE",
+  "cite": "東方風神録 6面〜EX・東方非想天則・東方茨歌仙",
+  "note": "風神の湖のほとりに鎮座する神社です。太い注連縄と四本の御柱、そして信仰を集めるための手腕はなかなかのものだとか。",
+  "aliases": [
+   "洩矢諏訪子",
+   "東風谷早苗",
+   "八坂神奈子",
+   "もりやじんじゃ",
+   "守屋神社",
+   "風神録"
+  ],
+  "kind": "event",
+  "zone": "mtn"
+ },
+ "rope": {
+  "id": "rope",
+  "name": "索道山麓駅",
+  "ref": "妖怪之山",
+  "source": "https://thwiki.cc/%E5%A6%96%E6%80%AA%E4%B9%8B%E5%B1%B1",
+  "cite": "東方茨歌仙・東方酔蝶華",
+  "note": "守矢神社が参拝客のために架けたロープウェイの山麓駅です。山の麓から一気に境内まで運んでくれる便利な設備ですね。",
+  "aliases": [
+   "ロープウェイ"
+  ],
+  "kind": "property",
+  "zone": "mtn"
+ },
+ "forestline": {
+  "id": "forestline",
+  "name": "森林限界",
+  "ref": "妖怪之山",
+  "source": "https://thwiki.cc/%E5%A6%96%E6%80%AA%E4%B9%8B%E5%B1%B1",
+  "cite": "東方風神録 5面・東方文花帖DS",
+  "note": "木立が途切れ、むき出しの岩と冷たい風が支配する山の高みです。ここを越えると、いよいよ山頂や雲海が間近に迫ります。",
+  "aliases": [
+   "五合目"
+  ],
+  "kind": "event",
+  "zone": "mtn"
+ },
+ "cliff": {
+  "id": "cliff",
+  "name": "秘天崖",
+  "ref": "秘天崖",
+  "source": "https://thwiki.cc/%E7%A7%98%E5%A4%A9%E5%B4%96",
+  "cite": "東方虹龍洞 2面・東方獣王園",
+  "note": "山童たちが根城にしている険しい断崖です。商魂たくましい彼女たちが、崖の上で何やら取引をしているようです。",
+  "kind": "event",
+  "zone": "mtn"
+ },
+ "roof": {
+  "id": "roof",
+  "name": "偽天棚",
+  "ref": "伪天棚",
+  "source": "https://thwiki.cc/%E4%BC%AA%E5%A4%A9%E6%A3%9A",
+  "cite": "東方虹龍洞 3面・東方酔蝶華 第29話",
+  "note": "妖怪の山の深い場所に開けた、煙のたなびく高地です。妖しい賭場や鉱山がすぐ近くにあります。",
+  "kind": "event",
+  "zone": "mtn"
+ },
+ "casino": {
+  "id": "casino",
+  "name": "駒草の賭場",
+  "ref": "伪天棚",
+  "source": "https://thwiki.cc/%E4%BC%AA%E5%A4%A9%E6%A3%9A",
+  "cite": "東方虹龍洞 3面・東方酔蝶華 第29・30話",
+  "note": "駒草山如が仕切る山の賭場です。煙管の煙が漂う中、腕に覚えのある妖怪たちが熱く勝負を繰り広げています。",
+  "aliases": [
+   "駒草山如"
+  ],
+  "kind": "property",
+  "zone": "mtn"
+ },
+ "mine": {
+  "id": "mine",
+  "name": "虹龍洞",
+  "ref": "虹龙洞（场景）",
+  "source": "https://thwiki.cc/%E8%99%B9%E9%BE%99%E6%B4%9E%EF%BC%88%E5%9C%BA%E6%99%AF%EF%BC%89",
+  "cite": "東方虹龍洞 4面・EX",
+  "note": "希少な龍珠が採掘される山の鉱洞です。洞の奥からは、吸い込まれそうな七色の光が漏れています。",
+  "aliases": [
+   "龍珠の鉱山",
+   "こうりゅうどう",
+   "姫虫百々世"
+  ],
+  "kind": "event",
+  "zone": "mtn"
+ },
+ "genbu": {
+  "id": "genbu",
+  "name": "玄武の沢",
+  "ref": "玄武涧",
+  "source": "https://thwiki.cc/%E7%8E%84%E6%AD%A6%E6%B6%A7",
+  "cite": "東方心綺楼・東方深秘録・東方茨歌仙",
+  "note": "六角柱の岩が連なる、山の東麓と魔法の森の間の渓谷です。河童たちの技術と遊び心が詰まった場所ですね。",
+  "aliases": [
+   "玄武渓谷",
+   "げんぶのさわ"
+  ],
+  "kind": "event",
+  "zone": "valley"
+ },
+ "kappa": {
+  "id": "kappa",
+  "name": "河童のアジト",
+  "ref": "玄武涧",
+  "source": "https://thwiki.cc/%E7%8E%84%E6%AD%A6%E6%B6%A7",
+  "cite": "東方求聞史紀・東方茨歌仙",
+  "note": "谷底の配管と洞窟に隠された河童たちの秘密基地です。昼夜を問わず、怪しげな発明品が組み上げられているようです。",
+  "aliases": [
+   "河童の拠点",
+   "河城にとり"
+  ],
+  "kind": "property",
+  "zone": "valley"
+ },
+ "pine": {
+  "id": "pine",
+  "name": "妖怪の樹海",
+  "ref": "妖怪的树海",
+  "source": "https://thwiki.cc/%E5%A6%96%E6%80%AA%E7%9A%84%E6%A0%91%E6%B5%B7",
+  "cite": "東方求聞史紀・東方風神録 1〜2面",
+  "note": "妖怪の山の裾野に広がる鬱蒼とした樹海です。ここから先は、人間だけで踏み込むには少し覚悟がいります。",
+  "kind": "event",
+  "zone": "valley"
+ },
+ "peony": {
+  "id": "peony",
+  "name": "芍薬畑",
+  "ref": "妖怪之山",
+  "source": "https://thwiki.cc/%E5%A6%96%E6%80%AA%E4%B9%8B%E5%B1%B1",
+  "cite": "東方茨歌仙",
+  "note": "永遠亭が山の中腹で大切に育てている薬用の芍薬畑です。見頃になると斜面に大輪の花が咲き乱れます。",
+  "aliases": [
+   "永遠亭の芍薬畑"
+  ],
+  "kind": "property",
+  "zone": "valley"
+ },
+ "octo": {
+  "id": "octo",
+  "name": "蛸の池の祠",
+  "ref": "妖怪之山",
+  "source": "https://thwiki.cc/%E5%A6%96%E6%80%AA%E4%B9%8B%E5%B1%B1",
+  "cite": "東方茨歌仙",
+  "note": "河童たちが建てたという、山麓の池のほとりの小さな祠です。池には本当に大きな蛸が棲んでいるらしいですよ。",
+  "kind": "event",
+  "zone": "valley"
+ },
+ "lost": {
+  "id": "lost",
+  "name": "マヨヒガ",
+  "ref": "迷途之家",
+  "source": "https://thwiki.cc/%E8%BF%B7%E9%80%94%E4%B9%8B%E5%AE%B6",
+  "cite": "東方妖妖夢 2面・東方文花帖",
+  "note": "妖怪の山にひっそり残る、人の気配のない不思議な村です。迷い込んだ旅人がお椀を持ち帰ると福があるとか、ないとか。",
+  "aliases": [
+   "迷ひ家",
+   "迷い家",
+   "まよいが"
+  ],
+  "kind": "event",
+  "zone": "san"
+ },
+ "sanct": {
+  "id": "sanct",
+  "name": "聖域",
+  "ref": "圣域",
+  "source": "https://thwiki.cc/%E5%9C%A3%E5%9F%9F",
+  "cite": "東方錦上京 1〜3面・東方天空璋 2面・東方酔蝶華",
+  "note": "周囲から隔てられた、どこか張り詰めた空気の深い森です。ここから紅葉に染まる山道へと踏み込んでいきます。",
+  "aliases": [
+   "せいいき",
+   "せいき"
+  ],
+  "kind": "event",
+  "zone": "san"
+ },
+ "autumn": {
+  "id": "autumn",
+  "name": "紅葉の山",
+  "ref": "圣域",
+  "source": "https://thwiki.cc/%E5%9C%A3%E5%9F%9F",
+  "cite": "東方風神録 1面・東方錦上京",
+  "note": "燃えるような紅葉に覆われた聖域の山肌です。その奥に、異質な四角錐の姿が見え隠れしています。",
+  "aliases": [
+   "紅葉に覆われた山"
+  ],
+  "kind": "event",
+  "zone": "san"
+ },
+ "asama": {
+  "id": "asama",
+  "name": "浅間浄穢山",
+  "ref": "浅间净秽山",
+  "source": "https://thwiki.cc/%E6%B5%85%E9%97%B4%E5%87%80%E7%A7%BD%E5%B1%B1",
+  "cite": "東方錦上京 4〜6面",
+  "note": "聖域の奥にそびえ立つ巨大な四角錐の山です。内部には不思議な迷宮と太古の記憶が封じられているのだとか。",
+  "aliases": [
+   "ピラミッド",
+   "あさまじょうえざん",
+   "錦上京",
+   "ユイマン浅間",
+   "磐永阿梨夜"
+  ],
+  "kind": "event",
+  "zone": "san"
+ },
+ "maze": {
+  "id": "maze",
+  "name": "ゾルタクスの唯心迷宮",
+  "ref": "浅间净秽山",
+  "source": "https://thwiki.cc/%E6%B5%85%E9%97%B4%E5%87%80%E7%A7%BD%E5%B1%B1",
+  "cite": "東方錦上京 4〜6面",
+  "note": "浅間浄穢山の内部に広がる、色彩の移ろう不思議な迷宮です。歩いているうちに、方角の感覚が揺らいでしまいそうですね。",
+  "aliases": [
+   "迷宮",
+   "四季の縦穴"
+  ],
+  "kind": "event",
+  "zone": "san"
+ },
+ "valWest": {
+  "id": "valWest",
+  "name": "山の西の辺境",
+  "ref": "妖怪之山",
+  "source": "https://thwiki.cc/%E5%A6%96%E6%80%AA%E4%B9%8B%E5%B1%B1",
+  "cite": "東方求聞史紀",
+  "note": "人も妖怪もめったに近づかない、山の西側の静かな辺境です。",
+  "kind": "event",
+  "zone": "san"
+ },
+ "hole": {
+  "id": "hole",
+  "name": "幻想風穴",
+  "ref": "幻想风穴",
+  "source": "https://thwiki.cc/%E5%B9%BB%E6%83%B3%E9%A3%8E%E7%A9%B4",
+  "cite": "東方地霊殿 1面",
+  "note": "妖怪の山の麓に口を開けた深い風穴です。底から吹き上げる強い風の向こうに、かつての地獄が広がっています。",
+  "aliases": [
+   "げんそうふうけつ"
+  ],
+  "kind": "event",
+  "zone": "spring"
+ },
+ "geyser": {
+  "id": "geyser",
+  "name": "地獄谷の間欠泉",
+  "ref": "间歇泉",
+  "source": "https://thwiki.cc/%E9%97%B4%E6%AD%87%E6%B3%89",
+  "cite": "東方地霊殿・東方茨歌仙",
+  "note": "地獄谷の砂地に勢いよく噴き上がる間欠泉です。地底の熱気がここまで伝わってきますね。",
+  "kind": "event",
+  "zone": "spring"
+ },
+ "power": {
+  "id": "power",
+  "name": "間欠泉地下センター",
+  "ref": "间歇泉地下中心",
+  "source": "https://thwiki.cc/%E9%97%B4%E6%AD%87%E6%B3%89%E5%9C%B0%E4%B8%8B%E4%B8%AD%E5%BF%83",
+  "cite": "東方非想天則 3〜4面・東方茨歌仙 第2・28話",
+  "note": "河童たちが管理する地熱研究施設です。円筒形の塔の奥には、地底の核融合炉まで直通する昇降路があるそうですよ。",
+  "aliases": [
+   "地獄谷間欠泉センター",
+   "かんけつせんちかせんたー",
+   "間欠泉地下センター入口"
+  ],
+  "kind": "property",
+  "zone": "spring"
+ },
+ "lift": {
+  "id": "lift",
+  "name": "間欠泉地下センター通路",
+  "ref": "东方非想天则/场景",
+  "source": "https://thwiki.cc/%E4%B8%9C%E6%96%B9%E9%9D%9E%E6%83%B3%E5%A4%A9%E5%88%99/%E5%9C%BA%E6%99%AF",
+  "cite": "東方非想天則 3〜4面",
+  "note": "地下センターの奥へと続く長い連絡通路です。ここから一気に地底深くまで降りていけます。",
+  "aliases": [
+   "地下センター入口"
+  ],
+  "kind": "event",
+  "zone": "spring"
+ },
+ "baths": {
+  "id": "baths",
+  "name": "間欠泉の温泉",
+  "ref": "间歇泉地下中心",
+  "source": "https://thwiki.cc/%E9%97%B4%E6%AD%87%E6%B3%89%E5%9C%B0%E4%B8%8B%E4%B8%AD%E5%BF%83",
+  "cite": "東方茨歌仙",
+  "note": "地熱を引いて湧かせた地上の湯治場です。旅の疲れを癒やすにはもってこいの立ち寄り処ですね。",
+  "kind": "property",
+  "zone": "spring"
+ },
+ "temple": {
+  "id": "temple",
+  "name": "命蓮寺",
+  "ref": "命莲寺",
+  "source": "https://thwiki.cc/%E5%91%BD%E8%8E%B2%E5%AF%BA",
+  "cite": "東方神灵廟 2面・EX・東方心綺楼・東方深秘録",
+  "note": "聖白蓮が開いた、人間にも妖怪にも開かれたお寺です。法話の日は、なぜか怪談大会のように盛り上がっているのだとか。",
+  "aliases": [
+   "聖白蓮",
+   "みょうれんじ",
+   "命蓮寺本堂",
+   "びゃくれん"
+  ],
+  "kind": "event",
+  "zone": "temple"
+ },
+ "grave": {
+  "id": "grave",
+  "name": "命蓮寺墓地",
+  "ref": "命莲寺墓地",
+  "source": "https://thwiki.cc/%E5%91%BD%E8%8E%B2%E5%AF%BA%E5%A2%93%E5%9C%B0",
+  "cite": "東方神霊廟 3面・東方鈴奈庵 第31話・東方智霊奇伝",
+  "note": "命蓮寺の裏手に広がる、桜並木と石碑の静かな墓地です。墓石の向こうに、地底へ続く洞窟が隠れています。",
+  "aliases": [
+   "みょうれんじぼち",
+   "宮古芳香",
+   "幽谷響子"
+  ],
+  "kind": "event",
+  "zone": "temple"
+ },
+ "cave": {
+  "id": "cave",
+  "name": "夢殿大祀廟の洞窟",
+  "ref": "梦殿大祀庙（场景）",
+  "source": "https://thwiki.cc/%E6%A2%A6%E6%AE%BF%E5%A4%A7%E7%A5%80%E5%BA%99%EF%BC%88%E5%9C%BA%E6%99%AF%EF%BC%89",
+  "cite": "東方神霊廟 4面・東方智霊奇伝",
+  "note": "命蓮寺墓地の地下から大祀廟へと通じていた深い洞窟です。壁の奥には仙人の住処まで設けられていたとか。",
+  "aliases": [
+   "地底に通じる洞窟"
+  ],
+  "kind": "event",
+  "zone": "temple"
+ },
+ "yume": {
+  "id": "yume",
+  "name": "夢殿大祀廟",
+  "ref": "梦殿大祀庙（场景）",
+  "source": "https://thwiki.cc/%E6%A2%A6%E6%AE%BF%E5%A4%A7%E7%A5%80%E5%BA%99%EF%BC%88%E5%9C%BA%E6%99%AF%EF%BC%89",
+  "cite": "東方神霊廟 5〜6面・東方心綺楼・東方深秘録",
+  "note": "かつて豊聡耳神子が眠っていた壮麗な八角堂です。蓮の浮かぶ水面に映る屋根の姿が、なんとも神秘的ですね。",
+  "aliases": [
+   "ゆめどのだいしびょう",
+   "夢殿",
+   "豊聡耳神子",
+   "物部布都",
+   "蘇我屠自古"
+  ],
+  "kind": "event",
+  "zone": "temple"
+ },
+ "late": {
+  "id": "late",
+  "name": "残雪の道",
+  "ref": "残雪之道",
+  "source": "https://thwiki.cc/%E6%AE%8B%E9%9B%AA%E4%B9%8B%E9%81%93",
+  "cite": "東方星蓮船 1面",
+  "note": "青い草道の脇にまだ白い雪が残る、春の初めの細道です。この空の上から、宝船の航路が始まります。",
+  "kind": "event",
+  "zone": "temple"
+ },
+ "bamboo": {
+  "id": "bamboo",
+  "name": "迷いの竹林",
+  "ref": "迷途竹林",
+  "source": "https://thwiki.cc/%E8%BF%B7%E9%80%94%E7%AB%B9%E6%9E%97",
+  "cite": "東方永夜抄 4面・EX・東方花映塚",
+  "note": "人間の里を挟んで妖怪の山と反対側に広がる、目印の少ない深い竹林です。同じ景色ばかりに見えるので、案内人なしでは迷ってしまいますよ。",
+  "aliases": [
+   "まよいのちくりん",
+   "迷いの竹藪",
+   "竹やぶ",
+   "藤原妹紅"
+  ],
+  "kind": "event",
+  "zone": "bamboo"
+ },
+ "rabbit": {
+  "id": "rabbit",
+  "name": "兎の餅つき場",
+  "ref": "永远亭",
+  "source": "https://thwiki.cc/%E6%B0%B8%E8%BF%9C%E4%BA%AD",
+  "cite": "東方永夜抄・東方儚月抄",
+  "note": "竹林の一角で、永遠亭の妖怪兎たちが賑やかに餅をついている広場です。杵の音が遠くまで響いています。",
+  "aliases": [
+   "妖怪兎"
+  ],
+  "kind": "property",
+  "zone": "bamboo"
+ },
+ "eientei": {
+  "id": "eientei",
+  "name": "永遠亭",
+  "ref": "永远亭",
+  "source": "https://thwiki.cc/%E6%B0%B8%E8%BF%9C%E4%BA%AD",
+  "cite": "東方永夜抄 5〜6面・東方深秘録・東方儚月抄",
+  "note": "迷いの竹林の奥深くにひっそりと建つ、月明かりの屋敷です。外見は古風な和邸ですが、奥には月の都譲りの不思議な空間が広がっているとか。",
+  "aliases": [
+   "蓬莱山輝夜",
+   "八意永琳",
+   "えいえんてい",
+   "永夜抄",
+   "優曇華院",
+   "鈴仙",
+   "因幡てゐ"
+  ],
+  "kind": "event",
+  "zone": "bamboo"
+ },
+ "pharma": {
+  "id": "pharma",
+  "name": "永遠亭の薬売り",
+  "ref": "永远亭",
+  "source": "https://thwiki.cc/%E6%B0%B8%E8%BF%9C%E4%BA%AD",
+  "cite": "東方求聞史紀・東方茨歌仙",
+  "note": "永遠亭が里の人間たちのために用意する薬の調合処です。鈴仙がときどき里まで売り歩きに来るのも評判なのだとか。",
+  "aliases": [
+   "薬売り",
+   "薬屋",
+   "蓬莱薬局"
+  ],
+  "kind": "property",
+  "zone": "bamboo"
+ },
+ "corridor": {
+  "id": "corridor",
+  "name": "永遠亭の長廊",
+  "ref": "永远亭",
+  "source": "https://thwiki.cc/%E6%B0%B8%E8%BF%9C%E4%BA%AD",
+  "cite": "東方永夜抄 5面",
+  "note": "歩いても歩いても奥へ遠のいていく、永遠亭の不思議な廊下です。障子の向こうから、冴えた月明かりが差し込んでいます。",
+  "aliases": [
+   "永い廊下",
+   "無限回廊"
+  ],
+  "kind": "event",
+  "zone": "bamboo"
+ },
+ "moonexpo": {
+  "id": "moonexpo",
+  "name": "月都万象展",
+  "ref": "永远亭",
+  "source": "https://thwiki.cc/%E6%B0%B8%E8%BF%9C%E4%BA%AD",
+  "cite": "東方儚月抄・東方求聞史紀",
+  "note": "永遠亭に秘蔵された月の都の品々を披露する特別な展覧会です。幻想郷ではお目にかかれない珍しい器物が並びます。",
+  "aliases": [
+   "月都万象展会場"
+  ],
+  "kind": "event",
+  "zone": "bamboo"
+ },
+ "sun": {
+  "id": "sun",
+  "name": "太陽の畑",
+  "ref": "太阳花田",
+  "source": "https://thwiki.cc/%E5%A4%AA%E9%98%B3%E8%8A%B1%E7%94%B0",
+  "cite": "東方花映塚・東方求聞史紀",
+  "note": "斜面いちめんに向日葵が咲き誇る、眩しいほど明るい花畑です。花を踏み荒らすと、主である風見幽香がとても怒るそうですよ。",
+  "aliases": [
+   "風見幽香",
+   "向日葵畑",
+   "たいようのはたけ",
+   "ヒマワリ",
+   "ひまわり"
+  ],
+  "kind": "event",
+  "zone": "sun"
+ },
+ "stage": {
+  "id": "stage",
+  "name": "太陽の畑のライブステージ",
+  "ref": "太阳花田",
+  "source": "https://thwiki.cc/%E5%A4%AA%E9%98%B3%E8%8A%B1%E7%94%B0",
+  "cite": "東方憑依華",
+  "note": "向日葵の海のただ中に組まれた、賑やかな野外演奏ステージです。騒霊たちの華やかな音楽が花畑いっぱいに響きます。",
+  "aliases": [
+   "演奏舞台",
+   "プリズムリバー楽団",
+   "依神女苑",
+   "依神紫苑",
+   "憑依華"
+  ],
+  "kind": "event",
+  "zone": "sun"
+ },
+ "lily": {
+  "id": "lily",
+  "name": "無名の丘",
+  "ref": "无名之丘",
+  "source": "https://thwiki.cc/%E6%97%A0%E5%90%8D%E4%B9%8B%E4%B8%98",
+  "cite": "東方花映塚・東方求聞史紀",
+  "note": "可憐な白い鈴蘭が群生する、少し物寂しい丘です。美しい花ですが強い毒を持っているので、うっかり触れない方がよさそうですね。",
+  "aliases": [
+   "メディスン",
+   "鈴蘭畑",
+   "むめいのおか",
+   "鈴蘭"
+  ],
+  "kind": "event",
+  "zone": "hill"
+ },
+ "lilypath": {
+  "id": "lilypath",
+  "name": "鈴蘭の小径",
+  "ref": "无名之丘",
+  "source": "https://thwiki.cc/%E6%97%A0%E5%90%8D%E4%B9%8B%E4%B8%98",
+  "cite": "東方花映塚",
+  "note": "竹林と桜と鈴蘭の間を縫い、無名の丘へと続く細道です。",
+  "kind": "event",
+  "zone": "hill"
+ },
+ "sen": {
+  "id": "sen",
+  "name": "神子の仙界",
+  "ref": "神灵庙（场景）",
+  "source": "https://thwiki.cc/%E7%A5%9E%E7%81%B5%E5%BA%99%EF%BC%88%E5%9C%BA%E6%99%AF%EF%BC%89",
+  "cite": "東方心綺楼・東方深秘録・東方茨歌仙",
+  "note": "豊聡耳神子が開いた、俗世から隔てられた穏やかな仙界です。墓地の地下にあった廟も、いまはこちらへ移されたそうですよ。",
+  "aliases": [
+   "仙界"
+  ],
+  "kind": "event",
+  "zone": "zen"
+ },
+ "shinsen": {
+  "id": "shinsen",
+  "name": "神霊廟",
+  "ref": "神灵庙（场景）",
+  "source": "https://thwiki.cc/%E7%A5%9E%E7%81%B5%E5%BA%99%EF%BC%88%E5%9C%BA%E6%99%AF%EF%BC%89",
+  "cite": "東方心綺楼・東方深秘録",
+  "note": "反った軒が幾重にも重なる神子の道場です。仙人を目指す者たちの修行の場として、澄んだ気が満ちています。",
+  "aliases": [
+   "豊聡耳神子",
+   "道場",
+   "しんれいびょう"
+  ],
+  "kind": "event",
+  "zone": "zen"
+ },
+ "springcloud": {
+  "id": "springcloud",
+  "name": "春の雲",
+  "ref": "春之云",
+  "source": "https://thwiki.cc/%E6%98%A5%E4%B9%8B%E4%BA%91",
+  "cite": "東方星蓮船 2面",
+  "note": "残雪の道の上空にたなびく、やわらかな春の雲海です。風に揺られながら、巨大な船影が近づいてきます。",
+  "kind": "event",
+  "zone": "ship"
+ },
+ "ship": {
+  "id": "ship",
+  "name": "聖輦船",
+  "ref": "圣辇船",
+  "source": "https://thwiki.cc/%E5%9C%A3%E8%BE%87%E8%88%B9",
+  "cite": "東方星蓮船 3〜4面・東方心綺楼・東方深秘録",
+  "note": "雲の上を悠々と航行する、大きな白帆の宝船です。実は魔界へ渡るための船でもあったのだとか。",
+  "aliases": [
+   "せいれんせん",
+   "雲上の宝船",
+   "村紗水蜜",
+   "星蓮船",
+   "宝船",
+   "雲の上の宝船"
+  ],
+  "kind": "event",
+  "zone": "ship"
+ },
+ "hold": {
+  "id": "hold",
+  "name": "聖輦船の船倉",
+  "ref": "圣辇船",
+  "source": "https://thwiki.cc/%E5%9C%A3%E8%BE%87%E8%88%B9",
+  "cite": "東方星蓮船 4面",
+  "note": "宝物や荷が積まれた聖輦船の船倉です。見かけによらず広々としていて、ちょっとした市場も開けそうなほどです。",
+  "aliases": [
+   "船内"
+  ],
+  "kind": "property",
+  "zone": "ship"
+ },
+ "kasen": {
+  "id": "kasen",
+  "name": "華扇の仙界",
+  "ref": "华扇的仙界",
+  "source": "https://thwiki.cc/%E5%8D%8E%E6%89%87%E7%9A%84%E4%BB%99%E7%95%8C",
+  "cite": "東方憑依華 4〜5面・東方茨歌仙",
+  "note": "妖怪の山の奥から入れる、茨木華扇の仙界です。霧の向こうに、外界とは違うゆったりとした時間が流れています。",
+  "aliases": [
+   "茨木華扇",
+   "かせんのせんかい"
+  ],
+  "kind": "event",
+  "zone": "kasen"
+ },
+ "villa": {
+  "id": "villa",
+  "name": "茨華仙邸",
+  "ref": "华扇的仙界",
+  "source": "https://thwiki.cc/%E5%8D%8E%E6%89%87%E7%9A%84%E4%BB%99%E7%95%8C",
+  "cite": "東方茨歌仙 第3話〜",
+  "note": "動物たちがのびのびと暮らす、茨木華扇の立派な屋敷です。珍しい獣や山海の恵みがたくさん集まっているそうですよ。",
+  "aliases": [
+   "茨木華扇の屋敷",
+   "いばらかせん",
+   "茨木華扇"
+  ],
+  "kind": "property",
+  "zone": "kasen"
+ },
+ "sky": {
+  "id": "sky",
+  "name": "玄雲海",
+  "ref": "玄云海",
+  "source": "https://thwiki.cc/%E7%8E%84%E4%BA%91%E6%B5%B7",
+  "cite": "東方緋想天 5面・東方非想天則",
+  "note": "山頂のはるか上に広がる、緋色に染まった厚い雲の海です。この雲を抜けた先に、天人たちの世界が待っています。",
+  "aliases": [
+   "げんうんかい",
+   "永江衣玖"
+  ],
+  "kind": "event",
+  "zone": "sky"
+ },
+ "heaven": {
+  "id": "heaven",
+  "name": "天界",
+  "ref": "天界",
+  "source": "https://thwiki.cc/%E5%A4%A9%E7%95%8C",
+  "cite": "東方緋想天 6面・東方憑依華",
+  "note": "巨大な要石と雲海に守られた、天人たちの暮らす清らかな世界です。見下ろせば幻想郷が一望できます。",
+  "aliases": [
+   "天人",
+   "てんかい"
+  ],
+  "kind": "event",
+  "zone": "sky"
+ },
+ "summit": {
+  "id": "summit",
+  "name": "有頂天",
+  "ref": "天界",
+  "source": "https://thwiki.cc/%E5%A4%A9%E7%95%8C",
+  "cite": "東方緋想天 6面",
+  "note": "桃の花と宴の華やぎに満ちた天界の上層です。あまりに退屈なときは、天人が地上に異変を起こしてしまうこともあるとか。",
+  "aliases": [
+   "比那名居天子",
+   "うちょうてん"
+  ],
+  "kind": "property",
+  "zone": "sky"
+ },
+ "rainbow": {
+  "id": "rainbow",
+  "name": "月虹市場",
+  "ref": "月虹市场",
+  "source": "https://thwiki.cc/%E6%9C%88%E8%99%B9%E5%B8%82%E5%9C%BA",
+  "cite": "東方虹龍洞 5〜6面・東方酔蝶華",
+  "note": "月虹のかかる夜空だけに開かれる、幻の大市場です。天弓千亦のもと、色とりどりのアビリティカードや珍品が飛び交います。",
+  "aliases": [
+   "天弓千亦",
+   "げっこういちば",
+   "げっこうしじょう",
+   "虹龍洞"
+  ],
+  "kind": "event",
+  "zone": "sky"
+ },
+ "summer": {
+  "id": "summer",
+  "name": "真夏の上空",
+  "ref": "仲夏的高空",
+  "source": "https://thwiki.cc/%E4%BB%B2%E5%A4%8F%E7%9A%84%E9%AB%98%E7%A9%BA",
+  "cite": "東方天空璋 1面・東方獣王園",
+  "note": "眩しい夏の日差しが照りつける、妖怪の山の上空です。強い上昇気流に乗って雲の街道が続いています。",
+  "kind": "event",
+  "zone": "air"
+ },
+ "air": {
+  "id": "air",
+  "name": "幻想郷上空",
+  "ref": "幻想乡上空",
+  "source": "https://thwiki.cc/%E5%B9%BB%E6%83%B3%E4%B9%A1%E4%B8%8A%E7%A9%BA",
+  "cite": "東方萃夢想・東方輝針城 4面ほか",
+  "note": "幻想郷のあちこちを見下ろせる、雲の上の街道です。空を飛べる住人たちにとっては、一番の近道なのかもしれませんね。",
+  "kind": "event",
+  "zone": "air"
+ },
+ "storm": {
+  "id": "storm",
+  "name": "幻想郷上空・嵐",
+  "ref": "幻想乡上空（风暴）",
+  "source": "https://thwiki.cc/%E5%B9%BB%E6%83%B3%E4%B9%A1%E4%B8%8A%E7%A9%BA%EF%BC%88%E9%A3%8E%E6%9A%B4%EF%BC%89",
+  "cite": "東方輝針城 4面",
+  "note": "激しい雷雲と逆巻く風が吹き荒れる空域です。嵐の向こうに、常識外れの城が逆さまに浮かんでいます。",
+  "aliases": [
+   "嵐の雲"
+  ],
+  "kind": "event",
+  "zone": "air"
+ },
+ "castle": {
+  "id": "castle",
+  "name": "輝針城",
+  "ref": "辉针城（场景）",
+  "source": "https://thwiki.cc/%E8%BE%89%E9%92%88%E5%9F%8E%EF%BC%88%E5%9C%BA%E6%99%AF%EF%BC%89",
+  "cite": "東方輝針城 5〜6面・東方深秘録・東方憑依華",
+  "note": "石垣も天守閣も、まるごと上下逆さまに空を飛ぶ不思議な城です。中に入ると天井に畳が敷かれているそうですよ。",
+  "aliases": [
+   "少名針妙丸",
+   "きしんじょう",
+   "逆さ城",
+   "天守閣",
+   "鬼人正邪"
+  ],
+  "kind": "event",
+  "zone": "air"
+ },
+ "party": {
+  "id": "party",
+  "name": "萃夢想の空",
+  "ref": "东方萃梦想/场景",
+  "source": "https://thwiki.cc/%E4%B8%9C%E6%96%B9%E8%90%83%E6%A2%A6%E6%83%B3/%E5%9C%BA%E6%99%AF",
+  "cite": "東方萃夢想",
+  "note": "夕雲が艶やかに染まる上空の一角です。かつて宴会にまつわる異変のさなか、激しい弾幕が飛び交った場所ですね。",
+  "aliases": [
+   "萃夢想の幻想郷上空"
+  ],
+  "kind": "event",
+  "zone": "air"
+ },
+ "barrier": {
+  "id": "barrier",
+  "name": "幽明結界",
+  "ref": "幽明结界",
+  "source": "https://thwiki.cc/%E5%B9%BD%E6%98%8E%E7%BB%93%E7%95%8C",
+  "cite": "東方妖妖夢 4面",
+  "note": "生者の世界と冥界を隔てる、長い長い結界の境目です。ここをくぐると、ふっと空気の重さが変わります。",
+  "kind": "event",
+  "zone": "nether"
+ },
+ "nether": {
+  "id": "nether",
+  "name": "冥界",
+  "ref": "冥界",
+  "source": "https://thwiki.cc/%E5%86%A5%E7%95%8C",
+  "cite": "東方妖妖夢 6面・東方萃夢想・東方緋想天",
+  "note": "柔らかな桜色と静けさに包まれた、幽霊たちの暮らす世界です。騒がしい地上とは違い、時間が穏やかに流れています。",
+  "aliases": [
+   "幽霊",
+   "めいかい"
+  ],
+  "kind": "event",
+  "zone": "nether"
+ },
+ "stairs": {
+  "id": "stairs",
+  "name": "白玉楼の階段",
+  "ref": "冥界",
+  "source": "https://thwiki.cc/%E5%86%A5%E7%95%8C",
+  "cite": "東方妖妖夢 5面",
+  "note": "白玉楼へと延々と続く、気の遠くなるような長い石段です。一段一段上がるたびに、桜の香りが濃くなっていきます。",
+  "aliases": [
+   "白玉楼階段",
+   "石段"
+  ],
+  "kind": "event",
+  "zone": "nether"
+ },
+ "hakugyoku": {
+  "id": "hakugyoku",
+  "name": "白玉楼",
+  "ref": "白玉楼",
+  "source": "https://thwiki.cc/%E7%99%BD%E7%8E%89%E6%A5%BC",
+  "cite": "東方妖妖夢 6面・東方萃夢想・東方緋想天",
+  "note": "幽々子と妖夢が暮らす、桜と石庭に囲まれた冥界の大屋敷です。幾重にも折れた屋根と壮大な庭は、思わず息を呑む美しさですね。",
+  "aliases": [
+   "西行寺幽々子",
+   "魂魄妖夢",
+   "はくぎょくろう",
+   "妖々夢",
+   "幽々子",
+   "ようむ"
+  ],
+  "kind": "event",
+  "zone": "nether"
+ },
+ "sakura": {
+  "id": "sakura",
+  "name": "西行妖",
+  "ref": "白玉楼",
+  "source": "https://thwiki.cc/%E7%99%BD%E7%8E%89%E6%A5%BC",
+  "cite": "東方妖妖夢 6面",
+  "note": "白玉楼の庭に立つ、ひときわ巨大な妖怪桜です。満開になると恐ろしいことが起きると言われていますが、今は静かに咲いています。",
+  "aliases": [
+   "さいぎょうあやかし"
+  ],
+  "kind": "event",
+  "zone": "nether"
+ },
+ "winter": {
+  "id": "winter",
+  "name": "白玉楼の雪庭",
+  "ref": "东方绯想天/场景",
+  "source": "https://thwiki.cc/%E4%B8%9C%E6%96%B9%E7%BB%AF%E6%83%B3%E5%A4%A9/%E5%9C%BA%E6%99%AF",
+  "cite": "東方緋想天・東方非想天則",
+  "note": "静かに雪が降り積もった、もうひとつの白玉楼の庭です。桜の庭とはまた違う、凛とした白銀の趣がありますね。",
+  "aliases": [
+   "雪の庭"
+  ],
+  "kind": "event",
+  "zone": "nether"
+ },
+ "way": {
+  "id": "way",
+  "name": "中有の道",
+  "ref": "中有之道",
+  "source": "https://thwiki.cc/%E4%B8%AD%E6%9C%89%E4%B9%8B%E9%81%93",
+  "cite": "東方茨歌仙 第21話・東方求聞史紀",
+  "note": "三途の河へ向かう途中に開かれた、縁日のように賑やかな通りです。道の両側に茶店や屋台が立ち並んでいますよ。",
+  "kind": "property",
+  "zone": "higan"
+ },
+ "sai": {
+  "id": "sai",
+  "name": "賽の河原",
+  "ref": "赛之河原",
+  "source": "https://thwiki.cc/%E8%B5%9B%E4%B9%8B%E6%B2%B3%E5%8E%9F",
+  "cite": "東方鬼形獣 1面・東方茨歌仙 第46話",
+  "note": "三途の河の手前に広がる、石がいくつも積まれた河原です。ここから渡し舟に乗って彼岸を目指します。",
+  "aliases": [
+   "さいのかわら",
+   "戎瓔花"
+  ],
+  "kind": "event",
+  "zone": "higan"
+ },
+ "sanzu": {
+  "id": "sanzu",
+  "name": "三途の河",
+  "ref": "三途河",
+  "source": "https://thwiki.cc/%E4%B8%89%E9%80%94%E6%B2%B3",
+  "cite": "東方鬼形獣 2面・東方花映塚・東方求聞史紀",
+  "note": "此岸と彼岸を分かつ、風ひとつ吹かない静かな大河です。生きたまま渡ろうとしても、川幅がどんどん広がってしまうそうですよ。",
+  "aliases": [
+   "三途の川",
+   "小野塚小町",
+   "さんずのかわ"
+  ],
+  "kind": "event",
+  "zone": "higan"
+ },
+ "shore": {
+  "id": "shore",
+  "name": "彼岸",
+  "ref": "彼岸",
+  "source": "https://thwiki.cc/%E5%BD%BC%E5%B2%B8",
+  "cite": "東方鬼形獣 3面・東方花映塚・東方求聞史紀",
+  "note": "三途の河を渡った先に広がる、いつも暖かな光と彼岸花に満ちた岸辺です。季節も昼夜もない、不思議な安らぎがありますね。",
+  "aliases": [
+   "ひがん"
+  ],
+  "kind": "event",
+  "zone": "higan"
+ },
+ "hell": {
+  "id": "hell",
+  "name": "地獄",
+  "ref": "地狱",
+  "source": "https://thwiki.cc/%E5%9C%B0%E7%8B%B1",
+  "cite": "東方鬼形獣 4面・EX・東方獣王園",
+  "note": "経費削減のために新しく作られた現在の地獄です。閻魔たちの是非曲直庁が置かれていますが、奥の方は無法地帯なのだとか。",
+  "aliases": [
+   "新地獄",
+   "じごく",
+   "ヘカーティア"
+  ],
+  "kind": "event",
+  "zone": "hell"
+ },
+ "animal": {
+  "id": "animal",
+  "name": "畜生界",
+  "ref": "畜生界",
+  "source": "https://thwiki.cc/%E7%95%9C%E7%94%9F%E7%95%8C",
+  "cite": "東方鬼形獣 5面前半・東方獣王園・東方酔蝶華 第48話",
+  "note": "動物霊の組織が覇権を争う、弱肉強食の高層都市です。河童も驚くほどの先進技術があり、まるで巨大な企業街のようですよ。",
+  "aliases": [
+   "動物霊",
+   "ちくしょうかい",
+   "吉弔八千慧",
+   "驪駒早鬼",
+   "饕餮尤魔"
+  ],
+  "kind": "event",
+  "zone": "animal"
+ },
+ "garden": {
+  "id": "garden",
+  "name": "霊長園",
+  "ref": "灵长园",
+  "source": "https://thwiki.cc/%E7%81%B5%E9%95%BF%E5%9B%AD",
+  "cite": "東方鬼形獣 5面後半〜6面",
+  "note": "過密な高層ビル街のただ中に残る、水に囲まれた鍵穴形の森です。造形神・埴安神袿姫が人間霊たちを守護しています。",
+  "aliases": [
+   "埴安神袿姫",
+   "れいちょうえん",
+   "鬼形獣",
+   "杖刀偶磨弓"
+  ],
+  "kind": "event",
+  "zone": "animal"
+ },
+ "haniwa": {
+  "id": "haniwa",
+  "name": "霊長園の内廊",
+  "ref": "灵长园",
+  "source": "https://thwiki.cc/%E7%81%B5%E9%95%BF%E5%9B%AD",
+  "cite": "東方鬼形獣 6面",
+  "note": "霊長園の奥に広がる、人工的な光と埴輪兵団の回廊です。外の森からは想像もつかない異様な光景ですね。",
+  "aliases": [
+   "埴輪"
+  ],
+  "kind": "event",
+  "zone": "animal"
+ },
+ "tower": {
+  "id": "tower",
+  "name": "畜生界のビル街",
+  "ref": "畜生界",
+  "source": "https://thwiki.cc/%E7%95%9C%E7%94%9F%E7%95%8C",
+  "cite": "東方鬼形獣 5面・東方獣王園",
+  "note": "動物霊たちがひしめき合う、空を塞ぐほどの高層ビル群です。休む間もなく働き続ける「社畜」の世界なのだとか。",
+  "aliases": [
+   "高層ビル群"
+  ],
+  "kind": "property",
+  "zone": "animal"
+ },
+ "deep": {
+  "id": "deep",
+  "name": "地獄の深道",
+  "ref": "地狱的深道",
+  "source": "https://thwiki.cc/%E5%9C%B0%E7%8B%B1%E7%9A%84%E6%B7%B1%E9%81%93",
+  "cite": "東方地霊殿 2面",
+  "note": "幻想風穴を抜けた先、地上と地底をつなぐ橋の架かる道です。橋姫のパルスィが、通りかかる者を妬ましく見張っているそうですよ。",
+  "aliases": [
+   "水橋パルスィ",
+   "地獄の深道の橋"
+  ],
+  "kind": "event",
+  "zone": "old"
+ },
+ "old": {
+  "id": "old",
+  "name": "旧地獄",
+  "ref": "旧地狱",
+  "source": "https://thwiki.cc/%E6%97%A7%E5%9C%B0%E7%8B%B1",
+  "cite": "東方地霊殿・東方求聞口授・東方文果真報",
+  "note": "かつての地獄が放棄されたあと、鬼や怨霊が残った地底の世界です。今では地上からの観光地としても密かな人気があるとか。",
+  "aliases": [
+   "地底",
+   "きゅうじごく"
+  ],
+  "kind": "event",
+  "zone": "old"
+ },
+ "kyuto": {
+  "id": "kyuto",
+  "name": "旧都",
+  "ref": "旧都",
+  "source": "https://thwiki.cc/%E6%97%A7%E9%83%BD",
+  "cite": "東方地霊殿 3面・東方求聞口授",
+  "note": "鬼たちが江戸の町のように賑やかに暮らす、地底の歓楽街です。青い瓦屋根と提灯が軒を連ね、いつも酒宴と喧嘩が絶えません。",
+  "aliases": [
+   "鬼の旧都",
+   "きゅうと",
+   "旧都街道",
+   "星熊勇儀"
+  ],
+  "kind": "property",
+  "zone": "old"
+ },
+ "onsen": {
+  "id": "onsen",
+  "name": "旧地獄温泉街",
+  "ref": "旧地狱",
+  "source": "https://thwiki.cc/%E6%97%A7%E5%9C%B0%E7%8B%B1",
+  "cite": "東方剛欲異聞・東方茨歌仙",
+  "note": "星熊勇仪が取り仕切る、湯煙の立ちこめる地底の温泉街です。核融合炉の熱で湧く湯は効能抜群だそうですが、怨霊も多いとか。",
+  "aliases": [
+   "温泉街"
+  ],
+  "kind": "property",
+  "zone": "old"
+ },
+ "palace": {
+  "id": "palace",
+  "name": "地霊殿",
+  "ref": "地灵殿（场景）",
+  "source": "https://thwiki.cc/%E5%9C%B0%E7%81%B5%E6%AE%BF%EF%BC%88%E5%9C%BA%E6%99%AF%EF%BC%89",
+  "cite": "東方地霊殿 4面・東方心綺楼・東方智霊奇伝",
+  "note": "灼熱地獄跡の真上に建つ、ステンドグラスの美しい洋館です。主の古明地さとりは、近づく者の心をすべて読んでしまうそうですよ。",
+  "aliases": [
+   "古明地さとり",
+   "古明地こいし",
+   "ちれいでん",
+   "さとり",
+   "こいし",
+   "火焔猫燐"
+  ],
+  "kind": "event",
+  "zone": "old"
+ },
+ "firepit": {
+  "id": "firepit",
+  "name": "灼熱地獄跡",
+  "ref": "灼热地狱遗址",
+  "source": "https://thwiki.cc/%E7%81%BC%E7%83%AD%E5%9C%B0%E7%8B%B1%E9%81%97%E5%9D%80",
+  "cite": "東方地霊殿 5〜6面・東方剛欲異聞",
+  "note": "地霊殿のさらに下に広がる、業火と怨霊の残る巨大な縦穴です。火燐と空がそれぞれの役目を担って管理しています。",
+  "aliases": [
+   "旧灼熱地獄",
+   "お空",
+   "しゃくねつじごくあと",
+   "灼熱地獄",
+   "地霊殿",
+   "霊烏路空",
+   "うつほ"
+  ],
+  "kind": "event",
+  "zone": "fire"
+ },
+ "reactor": {
+  "id": "reactor",
+  "name": "核融合炉",
+  "ref": "核聚变炉",
+  "source": "https://thwiki.cc/%E6%A0%B8%E8%81%9A%E5%8F%98%E7%82%89",
+  "cite": "東方地霊殿 6面・東方非想天則・東方剛欲異聞",
+  "note": "太陽のように燃え盛る地底のエネルギー炉心です。霊烏路空が火力を操り、守矢神社の技術と結びついて幻想郷を支えています。",
+  "aliases": [
+   "核融合炉心",
+   "地底核融合炉",
+   "炉心"
+  ],
+  "kind": "event",
+  "zone": "fire"
+ },
+ "blood": {
+  "id": "blood",
+  "name": "旧血の池地獄",
+  "ref": "旧血池地狱",
+  "source": "https://thwiki.cc/%E6%97%A7%E8%A1%80%E6%B1%A0%E5%9C%B0%E7%8B%B1",
+  "cite": "東方剛欲異聞 5〜6面",
+  "note": "核融合炉のさらに底に隠されていた、呪われた血の池です。かつて黒い石油のように溢れ出し、地上まで大騒動になりました。",
+  "aliases": [
+   "血の池地獄",
+   "きゅうちのいけじごく",
+   "棄てられた血の池地獄",
+   "饕餮尤魔"
+  ],
+  "kind": "event",
+  "zone": "fire"
+ },
+ "oil": {
+  "id": "oil",
+  "name": "石油の海",
+  "ref": "东方刚欲异闻/场景",
+  "source": "https://thwiki.cc/%E4%B8%9C%E6%96%B9%E5%88%9A%E6%AC%B2%E5%BC%82%E9%97%BB/%E5%9C%BA%E6%99%AF",
+  "cite": "東方剛欲異聞 6面",
+  "note": "旧血の池地獄から溢れ出た、漆黒の液体が波打つ異様な海です。強い欲に引き寄せられてしまう危険な場所だとか。",
+  "aliases": [
+   "黒い水"
+  ],
+  "kind": "event",
+  "zone": "fire"
+ },
+ "makai": {
+  "id": "makai",
+  "name": "魔界",
+  "ref": "魔界",
+  "source": "https://thwiki.cc/%E9%AD%94%E7%95%8C",
+  "cite": "東方星蓮船 6面・東方文花帖DS",
+  "note": "星蓮船がたどり着く、妖しく光る別世界です。空間そのものが魔力に満ちていて、地上とは常識も法則も異なります。",
+  "aliases": [
+   "まかい",
+   "星蓮船"
+  ],
+  "kind": "event",
+  "zone": "makai"
+ },
+ "hokkai": {
+  "id": "hokkai",
+  "name": "法界",
+  "ref": "魔界",
+  "source": "https://thwiki.cc/%E9%AD%94%E7%95%8C",
+  "cite": "東方星蓮船 6面",
+  "note": "魔界の片隅にある、かつて聖白蓮が封じられていた空間です。黒い大地の向こうに、鮮やかな光の格子が浮かんでいます。",
+  "aliases": [
+   "聖白蓮",
+   "ほっかい"
+  ],
+  "kind": "event",
+  "zone": "makai"
+ },
+ "oldM": {
+  "id": "oldM",
+  "name": "魔界・旧作",
+  "ref": "官方场景（旧作）",
+  "source": "https://thwiki.cc/%E5%AE%98%E6%96%B9%E5%9C%BA%E6%99%AF%EF%BC%88%E6%97%A7%E4%BD%9C%EF%BC%89",
+  "cite": "東方怪綺談 3〜6面",
+  "note": "古い記憶の中に描かれた魔界の風景です。神綺の創り出した幻想的な街や氷原が、小さな区画に凝縮されています。",
+  "aliases": [
+   "神綺"
+  ],
+  "kind": "event",
+  "zone": "legacyM"
+ },
+ "mGate": {
+  "id": "mGate",
+  "name": "魔界の門",
+  "ref": "官方场景（旧作）",
+  "source": "https://thwiki.cc/%E5%AE%98%E6%96%B9%E5%9C%BA%E6%99%AF%EF%BC%88%E6%97%A7%E4%BD%9C%EF%BC%89",
+  "cite": "東方靈異伝・東方怪綺談",
+  "note": "東の国と旧作の魔界をつなぐ、古風な異界の門です。",
+  "aliases": [
+   "まかいのもん"
+  ],
+  "kind": "event",
+  "zone": "legacyM"
+ },
+ "mStreet": {
+  "id": "mStreet",
+  "name": "魔界街道",
+  "ref": "官方场景（旧作）",
+  "source": "https://thwiki.cc/%E5%AE%98%E6%96%B9%E5%9C%BA%E6%99%AF%EF%BC%88%E6%97%A7%E4%BD%9C%EF%BC%89",
+  "cite": "東方怪綺談 4面",
+  "note": "斜めに煉瓦が敷かれた、旧作の魔界の市街地です。異国情緒あふれる不思議なお店が並んでいるようですよ。",
+  "aliases": [
+   "魔界都市"
+  ],
+  "kind": "property",
+  "zone": "legacyM"
+ },
+ "pan": {
+  "id": "pan",
+  "name": "万魔殿",
+  "ref": "官方场景（旧作）",
+  "source": "https://thwiki.cc/%E5%AE%98%E6%96%B9%E5%9C%BA%E6%99%AF%EF%BC%88%E6%97%A7%E4%BD%9C%EF%BC%89",
+  "cite": "東方怪綺談 5〜6面",
+  "note": "神綺と夢子が待ち受ける、魔界の壮麗な宮殿です。",
+  "aliases": [
+   "パンデモニウム",
+   "夢子",
+   "ばんまでん",
+   "万魔殿",
+   "怪綺談"
+  ],
+  "kind": "event",
+  "zone": "legacyM"
+ },
+ "oldShrine": {
+  "id": "oldShrine",
+  "name": "博麗神社・旧作",
+  "ref": "官方场景（旧作）",
+  "source": "https://thwiki.cc/%E5%AE%98%E6%96%B9%E5%9C%BA%E6%99%AF%EF%BC%88%E6%97%A7%E4%BD%9C%EF%BC%89",
+  "cite": "東方靈異伝・東方封魔録",
+  "note": "かつての時代の姿を残す、山奥の博麗神社です。今の神社とはまた違った懐かしさがありますね。",
+  "aliases": [
+   "靈夢",
+   "靈異伝"
+  ],
+  "kind": "event",
+  "zone": "oldE"
+ },
+ "oldShip": {
+  "id": "oldShip",
+  "name": "夢幻遺跡",
+  "ref": "官方场景（旧作）",
+  "source": "https://thwiki.cc/%E5%AE%98%E6%96%B9%E5%9C%BA%E6%99%AF%EF%BC%88%E6%97%A7%E4%BD%9C%EF%BC%89",
+  "cite": "東方夢時空 6〜7面",
+  "note": "岡崎夢美の乗る可能性空間移動船が降り立った、神社の近くの不思議な遺跡です。",
+  "aliases": [
+   "可能性空間移動船",
+   "岡崎夢美",
+   "夢時空",
+   "いせき"
+  ],
+  "kind": "event",
+  "zone": "oldE"
+ },
+ "ellen": {
+  "id": "ellen",
+  "name": "エレンの魔法店",
+  "ref": "官方场景（旧作）",
+  "source": "https://thwiki.cc/%E5%AE%98%E6%96%B9%E5%9C%BA%E6%99%AF%EF%BC%88%E6%97%A7%E4%BD%9C%EF%BC%89",
+  "cite": "東方夢時空 エレンED",
+  "note": "ふわふわとした魔女の店主・エレンが開いた可愛らしい魔法のお店です。",
+  "aliases": [
+   "ふわふわエレン魔法店",
+   "ふわふわエレンの魔法のお店",
+   "エレン"
+  ],
+  "kind": "property",
+  "zone": "oldE"
+ },
+ "hallM": {
+  "id": "hallM",
+  "name": "夢幻館",
+  "ref": "官方场景（旧作）",
+  "source": "https://thwiki.cc/%E5%AE%98%E6%96%B9%E5%9C%BA%E6%99%AF%EF%BC%88%E6%97%A7%E4%BD%9C%EF%BC%89",
+  "cite": "東方幻想郷 4〜6面",
+  "note": "干上がった血の湖の先に建つ、幽香の古い館です。夢と現の狭間にひっそりと佇んでいます。",
+  "aliases": [
+   "夢幻館入口",
+   "幽香",
+   "むげんかん",
+   "風見幽香",
+   "ゆうか"
+  ],
+  "kind": "event",
+  "zone": "oldD"
+ },
+ "reima": {
+  "id": "reima",
+  "name": "霊魔殿",
+  "ref": "官方场景（旧作）",
+  "source": "https://thwiki.cc/%E5%AE%98%E6%96%B9%E5%9C%BA%E6%99%AF%EF%BC%88%E6%97%A7%E4%BD%9C%EF%BC%89",
+  "cite": "東方封魔録 3面",
+  "note": "世界の狭間・幻夢界に浮かぶ、悪霊・魅魔の居城です。",
+  "aliases": [
+   "靈魔殿",
+   "魅魔"
+  ],
+  "kind": "event",
+  "zone": "oldD"
+ },
+ "oldSilent": {
+  "id": "oldSilent",
+  "name": "静かなる神殿",
+  "ref": "官方场景（旧作）",
+  "source": "https://thwiki.cc/%E5%AE%98%E6%96%B9%E5%9C%BA%E6%99%AF%EF%BC%88%E6%97%A7%E4%BD%9C%EF%BC%89",
+  "cite": "東方靈異伝 地獄ルート",
+  "note": "赤い外壁と青暗い内部が印象的な、古い時代の地獄の神殿です。",
+  "aliases": [
+   "矜羯羅",
+   "地獄・旧作"
+  ],
+  "kind": "event",
+  "zone": "oldH"
+ },
+ "doors": {
+  "id": "doors",
+  "name": "後戸の国",
+  "ref": "后户之国",
+  "source": "https://thwiki.cc/%E5%90%8E%E6%88%B7%E4%B9%8B%E5%9B%BD",
+  "cite": "東方天空璋 5〜6面・EX・東方酔蝶華 第23話",
+  "note": "万物の背中に通じる無数の扉が並ぶ、摩多羅隠岐奈の世界です。四季折々の扉が、思いもよらない場所へと繋がっていますよ。",
+  "aliases": [
+   "摩多羅隠岐奈",
+   "うしろどのくに",
+   "天空璋",
+   "後ろ戸",
+   "隠岐奈"
+  ],
+  "kind": "event",
+  "zone": "back"
+ },
+ "door1": {
+  "id": "door1",
+  "name": "春の扉",
+  "ref": "后户之国",
+  "source": "https://thwiki.cc/%E5%90%8E%E6%88%B7%E4%B9%8B%E5%9B%BD",
+  "cite": "東方天空璋",
+  "note": "爛漫の春の景色へと開かれた後戸の扉です。",
+  "kind": "event",
+  "zone": "back"
+ },
+ "door2": {
+  "id": "door2",
+  "name": "夏の扉",
+  "ref": "后户之国",
+  "source": "https://thwiki.cc/%E5%90%8E%E6%88%B7%E4%B9%8B%E5%9B%BD",
+  "cite": "東方天空璋",
+  "note": "向日葵の揺れる夏の日差しへと通じる後戸の扉です。",
+  "kind": "event",
+  "zone": "back"
+ },
+ "door3": {
+  "id": "door3",
+  "name": "秋の扉",
+  "ref": "后户之国",
+  "source": "https://thwiki.cc/%E5%90%8E%E6%88%B7%E4%B9%8B%E5%9B%BD",
+  "cite": "東方天空璋",
+  "note": "紅葉と実りの秋の色を映す後戸の扉です。",
+  "kind": "event",
+  "zone": "back"
+ },
+ "door4": {
+  "id": "door4",
+  "name": "冬の扉",
+  "ref": "后户之国",
+  "source": "https://thwiki.cc/%E5%90%8E%E6%88%B7%E4%B9%8B%E5%9B%BD",
+  "cite": "東方天空璋",
+  "note": "扉の向こうから冷たい風が吹き込んできます。ここだけは、まだ冬のようです。",
+  "kind": "event",
+  "zone": "back"
+ },
+ "dream": {
+  "id": "dream",
+  "name": "夢の世界",
+  "ref": "梦境世界",
+  "source": "https://thwiki.cc/%E6%A2%A6%E5%A2%83%E4%B8%96%E7%95%8C",
+  "cite": "東方紺珠伝 3面・東方憑依華・東方酔蝶華",
+  "note": "あらゆる生き物の夢が交差する幻想空間です。ドレミー・スイートが、悪夢に迷い込んだ住人たちを見守っているそうですよ。",
+  "aliases": [
+   "ドレミー・スイート",
+   "ゆめのせかい",
+   "紺珠伝",
+   "憑依華"
+  ],
+  "kind": "event",
+  "zone": "dream"
+ },
+ "wheel": {
+  "id": "wheel",
+  "name": "夢の遊園地",
+  "ref": "梦境世界",
+  "source": "https://thwiki.cc/%E6%A2%A6%E5%A2%83%E4%B8%96%E7%95%8C",
+  "cite": "東方憑依華",
+  "note": "夢の世界に浮かぶ、観覧車と城の楽しい遊園地です。目が覚める前に、ひと遊びしていくのも悪くありませんね。",
+  "aliases": [
+   "観覧車"
+  ],
+  "kind": "property",
+  "zone": "dream"
+ },
+ "redstar": {
+  "id": "redstar",
+  "name": "赤い星",
+  "ref": "梦境世界",
+  "source": "https://thwiki.cc/%E6%A2%A6%E5%A2%83%E4%B8%96%E7%95%8C",
+  "cite": "東方紺珠伝 3面",
+  "note": "夢の通路の先に怪しく輝く赤い天体です。",
+  "kind": "event",
+  "zone": "dream"
+ },
+ "kaian": {
+  "id": "kaian",
+  "name": "第四槐安通路",
+  "ref": "梦境世界",
+  "source": "https://thwiki.cc/%E6%A2%A6%E5%A2%83%E4%B8%96%E7%95%8C",
+  "cite": "東方紺珠伝 3〜4面",
+  "note": "夢の世界を抜け、はるか月の都へと直結する秘密の連絡通路です。格子の向こうに巨大な月が浮かんでいます。",
+  "aliases": [
+   "第四槐安の通路",
+   "秘密の連絡通路",
+   "だいよんかいあんつうろ",
+   "槐安通路"
+  ],
+  "kind": "event",
+  "zone": "dream"
+ },
+ "moon": {
+  "id": "moon",
+  "name": "月の都",
+  "ref": "月之都",
+  "source": "https://thwiki.cc/%E6%9C%88%E4%B9%8B%E9%83%BD",
+  "cite": "東方紺珠伝 4面・東方儚月抄・東方求聞史紀",
+  "note": "月の裏側に築かれた、穢れを嫌う月人たちの白亜の大都市です。古風な宮殿と高層建築が並ぶ、息を呑むほど美しい都ですよ。",
+  "aliases": [
+   "月面",
+   "月の裏側",
+   "つきのみやこ",
+   "月世界",
+   "月の都",
+   "儚月抄",
+   "紺珠伝"
+  ],
+  "kind": "event",
+  "zone": "moon"
+ },
+ "sea": {
+  "id": "sea",
+  "name": "静かの海・裏",
+  "ref": "静海",
+  "source": "https://thwiki.cc/%E9%9D%99%E6%B5%B7",
+  "cite": "東方紺珠伝 5〜6面・東方儚月抄",
+  "note": "結界の内側に広がる、地球の姿を映す神秘的な月の海です。空気も水も澄み渡っています。",
+  "aliases": [
+   "静かの海",
+   "しずかのうみ",
+   "静海"
+  ],
+  "kind": "event",
+  "zone": "moon"
+ },
+ "near": {
+  "id": "near",
+  "name": "静かの海・表",
+  "ref": "静海",
+  "source": "https://thwiki.cc/%E9%9D%99%E6%B5%B7",
+  "cite": "東方紺珠伝・東方儚月抄",
+  "note": "結界の外側、空気のない荒涼とした月面の海です。裏側の豊かな都との落差に驚かされますね。",
+  "aliases": [
+   "月の表側"
+  ],
+  "kind": "event",
+  "zone": "moon"
+ },
+ "orchard": {
+  "id": "orchard",
+  "name": "月の桃園",
+  "ref": "月之都",
+  "source": "https://thwiki.cc/%E6%9C%88%E4%B9%8B%E9%83%BD",
+  "cite": "東方儚月抄",
+  "note": "香り高い桃が実る月の都の果樹園です。天界のものとはまた違った、上品な甘さがあるのだとか。",
+  "aliases": [
+   "桃園"
+  ],
+  "kind": "property",
+  "zone": "moon"
+ },
+ "moonGate": {
+  "id": "moonGate",
+  "name": "月都の門",
+  "ref": "月之都",
+  "source": "https://thwiki.cc/%E6%9C%88%E4%B9%8B%E9%83%BD",
+  "cite": "東方紺珠伝 4面",
+  "note": "夢の通路を抜けた先にそびえる、月の都の荘厳な大門です。うっかり穢れを持ち込むと、門番に追い返されてしまいますよ。",
+  "kind": "event",
+  "zone": "moon"
+ },
+ "watatsuki": {
+  "id": "watatsuki",
+  "name": "綿月邸",
+  "ref": "月之都",
+  "source": "https://thwiki.cc/%E6%9C%88%E4%B9%8B%E9%83%BD",
+  "cite": "東方儚月抄",
+  "note": "月の都の重鎮・綿月姉妹が暮らす壮麗な屋敷です。手入れの行き届いた広い庭が都の北側に広がっています。",
+  "aliases": [
+   "綿月豊姫",
+   "綿月依姫"
+  ],
+  "kind": "event",
+  "zone": "moon"
+ },
+ "torifune": {
+  "id": "torifune",
+  "name": "鳥船遺跡",
+  "ref": "鸟船（场景）",
+  "source": "https://thwiki.cc/%E9%B8%9F%E8%88%B9%EF%BC%88%E5%9C%BA%E6%99%AF%EF%BC%89",
+  "cite": "鳥船遺跡（音楽CD）",
+  "note": "地球の軌道上に取り残された、かつての宇宙ステーションです。無人の建造物の中で、独自の生態系が静かに息づいています。",
+  "aliases": [
+   "鳥船",
+   "とりふね",
+   "とりぶね",
+   "鳥船遺跡"
+  ],
+  "kind": "event",
+  "zone": "torifune"
+ },
+ "ama": {
+  "id": "ama",
+  "name": "天鳥船神社",
+  "ref": "鸟船（场景）",
+  "source": "https://thwiki.cc/%E9%B8%9F%E8%88%B9%EF%BC%88%E5%9C%BA%E6%99%AF%EF%BC%89",
+  "cite": "鳥船遺跡（音楽CD）",
+  "note": "鳥船の内部に祀られた、宇宙の交通安全を祈る小さな神社です。こんな空の果てにも神様がいるのですね。",
+  "kind": "event",
+  "zone": "torifune"
+ },
+ "green": {
+  "id": "green",
+  "name": "衛星の温室",
+  "ref": "鸟船（场景）",
+  "source": "https://thwiki.cc/%E9%B8%9F%E8%88%B9%EF%BC%88%E5%9C%BA%E6%99%AF%EF%BC%89",
+  "cite": "鳥船遺跡（音楽CD）",
+  "note": "鳥船の中で実験的に育てられていた緑の温室区画です。今では立派な小さな森になっています。",
+  "kind": "property",
+  "zone": "torifune"
+ },
+ "out": {
+  "id": "out",
+  "name": "外の世界",
+  "ref": "外面世界",
+  "source": "https://thwiki.cc/%E5%A4%96%E9%9D%A2%E4%B8%96%E7%95%8C",
+  "cite": "東方深秘録・東方憑依華・東方香霖堂",
+  "note": "博麗大結界の向こう側に広がる、科学と喧騒の現実世界です。幻想郷の静けさから抜けると、街の明かりが眩しく感じられますね。",
+  "aliases": [
+   "外界",
+   "そとのせかい",
+   "秘封倶楽部",
+   "宇佐見菫子"
+  ],
+  "kind": "event",
+  "zone": "outside"
+ },
+ "school2": {
+  "id": "school2",
+  "name": "東深見高校",
+  "ref": "官方场景",
+  "source": "https://thwiki.cc/%E5%AE%98%E6%96%B9%E5%9C%BA%E6%99%AF",
+  "cite": "東方深秘録・東方憑依華",
+  "note": "宇佐見菫子が通う外の世界の高等学校です。放課後には、非公認の「秘封倶楽部」が怪しげな研究をしているとか。",
+  "aliases": [
+   "宇佐見菫子",
+   "東深見高等学校"
+  ],
+  "kind": "event",
+  "zone": "outside"
+ },
+ "kyoto": {
+  "id": "kyoto",
+  "name": "酉京都駅",
+  "ref": "卯酉新干线",
+  "source": "https://thwiki.cc/%E5%8D%AF%E9%85%89%E6%96%B0%E5%B9%B2%E7%BA%BF",
+  "cite": "卯酉東海道（音楽CD）",
+  "note": "地下を東へ走る「卯酉新幹線」の京都側ターミナル駅です。古都の風情と近未来の鉄道が不思議に溶け合っています。",
+  "aliases": [
+   "京都"
+  ],
+  "kind": "property",
+  "zone": "outside"
+ },
+ "tokyo": {
+  "id": "tokyo",
+  "name": "卯東京駅",
+  "ref": "卯酉新干线",
+  "source": "https://thwiki.cc/%E5%8D%AF%E9%85%89%E6%96%B0%E5%B9%B2%E7%BA%BF",
+  "cite": "卯酉東海道（音楽CD）",
+  "note": "卯酉新幹線の終着となる東京側の大きな駅です。高層ビルと人の波が途切れることはありません。",
+  "aliases": [
+   "東京"
+  ],
+  "kind": "property",
+  "zone": "outside"
+ },
+ "rail": {
+  "id": "rail",
+  "name": "卯酉新幹線",
+  "ref": "卯酉新干线",
+  "source": "https://thwiki.cc/%E5%8D%AF%E9%85%89%E6%96%B0%E5%B9%B2%E7%BA%BF",
+  "cite": "卯酉東海道（音楽CD）",
+  "note": "京都と東京を地下トンネルで結ぶ、近未来の高速列車です。車窓のスクリーンには、なぜか懐かしい海岸や松林の風景が映し出されます。",
+  "aliases": [
+   "地下の新幹線",
+   "ぼうゆうしんかんせん",
+   "ぼうゆうとうかいどう",
+   "卯酉東海道"
+  ],
+  "kind": "event",
+  "zone": "outside"
+ },
+ "bar": {
+  "id": "bar",
+  "name": "バー・オールドアダム",
+  "ref": "Bar \"Old Adam\"（场景）",
+  "source": "https://thwiki.cc/Bar_%22Old_Adam%22%EF%BC%88%E5%9C%BA%E6%99%AF%EF%BC%89",
+  "cite": "燕石博物誌（音楽CD）",
+  "note": "蓮子とメリーが訪れた、旧型の酒ばかりを扱う隠れ家のようなバーです。カウンターの奥に古びた瓶がずらりと並んでいますよ。",
+  "aliases": [
+   "OldAdam",
+   "燕石博物誌"
+  ],
+  "kind": "property",
+  "zone": "outside"
+ },
+ "renda": {
+  "id": "renda",
+  "name": "蓮台野",
+  "ref": "莲台野（场景）",
+  "source": "https://thwiki.cc/%E8%8E%B2%E5%8F%B0%E9%87%8E%EF%BC%88%E5%9C%BA%E6%99%AF%EF%BC%89",
+  "cite": "蓮台野夜行（音楽CD）",
+  "note": "京都の片隅にある静かな墓地です。とある墓石をそっと動かすと、冥界へ通じる入口が現れるという噂があります。",
+  "aliases": [
+   "秘封倶楽部",
+   "れんだいの",
+   "蓮台野夜行"
+  ],
+  "kind": "event",
+  "zone": "outside"
+ },
+ "zenko": {
+  "id": "zenko",
+  "name": "善光寺",
+  "ref": "善光寺",
+  "source": "https://thwiki.cc/%E5%96%84%E5%85%89%E5%AF%BA",
+  "cite": "卯酉東海道・秘封倶楽部関連",
+  "note": "信州の名刹・善光寺です。秘封倶楽部の二人も旅の途中で立ち寄った、歴史ある大きなお寺ですね。",
+  "kind": "event",
+  "zone": "outside"
+ },
+ "seven": {
+  "id": "seven",
+  "name": "七夕坂",
+  "ref": "七夕坂（场景）",
+  "source": "https://thwiki.cc/%E4%B8%83%E5%A4%95%E5%9D%82%EF%BC%88%E5%9C%BA%E6%99%AF%EF%BC%89",
+  "cite": "七夕坂夢幻能（音楽CD）",
+  "note": "七月七日の巳の刻に深い霧が立ち込めるという、常陸国の不思議な坂道です。道端の地蔵の背に、異界への裂け目が隠れているとか。",
+  "aliases": [
+   "常陸国",
+   "たなばたざか",
+   "七夕坂夢幻能"
+  ],
+  "kind": "event",
+  "zone": "outside"
+ },
+ "capital": {
+  "id": "capital",
+  "name": "霊長新益京",
+  "ref": "灵长新益京（场景）",
+  "source": "https://thwiki.cc/%E7%81%B5%E9%95%BF%E6%96%B0%E7%9B%8A%E4%BA%AC%EF%BC%88%E5%9C%BA%E6%99%AF%EF%BC%89",
+  "cite": "七夕坂夢幻能（音楽CD）",
+  "note": "奈良の地に築かれたものの、やがて人の住まなくなった静かな都市です。大仏殿より高い建物を建ててはならない決まりだったそうですよ。",
+  "aliases": [
+   "れいちょうあらましきょう",
+   "奈良",
+   "新益京",
+   "霊長新益京"
+  ],
+  "kind": "event",
+  "zone": "outside"
+ },
+ "inari-beast-04": {
+  "id": "inari-beast-04",
+  "name": "八目鰻の屋台",
+  "ref": "妖怪兽道",
+  "source": "https://thwiki.cc/%E5%A6%96%E6%80%AA%E5%85%BD%E9%81%93",
+  "cite": "東方求聞史紀・東方酔蝶華",
+  "note": "妖怪獣道で夜雀のミスティアが引く赤提灯の屋台です。炭火で焼く八目鰻の香ばしい匂いがたまりませんね。",
+  "aliases": [
+   "ミスティア",
+   "ミスティア・ローレライ",
+   "八目鰻屋",
+   "やつめうなぎ",
+   "夜雀",
+   "焼き八目鰻",
+   "雀酒"
+  ],
+  "kind": "property",
+  "zone": "shrine"
+ },
+ "torii-hakurei-01": {
+  "id": "torii-hakurei-01",
+  "name": "博麗神社の石段",
+  "ref": "博丽神社",
+  "source": "https://thwiki.cc/%E5%8D%9A%E4%B8%BD%E7%A5%9E%E7%A4%BE",
+  "cite": "東方紅魔郷〜各作品",
+  "note": "長い石段を一段ずつ上がっていくと、ようやく博麗神社の境内が見えてきます。",
+  "aliases": [
+   "博麗神社参道"
+  ],
+  "kind": "event",
+  "zone": "shrine"
+ },
+ "torii-hakurei-02": {
+  "id": "torii-hakurei-02",
+  "name": "守矢神社の分社",
+  "ref": "博丽神社",
+  "source": "https://thwiki.cc/%E5%8D%9A%E4%B8%BD%E7%A5%9E%E7%A4%BE",
+  "cite": "東方茨歌仙・東方酔蝶華",
+  "note": "博麗神社の境内にちゃっかり設けられた、守矢神社の小さな分社です。信仰をめぐるやり取りが目に浮かびますね。",
+  "aliases": [
+   "分社",
+   "東風谷早苗"
+  ],
+  "kind": "event",
+  "zone": "shrine"
+ },
+ "eastSpring-hakurei-02": {
+  "id": "eastSpring-hakurei-02",
+  "name": "神社床下の小地獄",
+  "ref": "博丽神社",
+  "source": "https://thwiki.cc/%E5%8D%9A%E4%B8%BD%E7%A5%9E%E7%A4%BE",
+  "cite": "東方三月精 Visionary Fairies in Shrine",
+  "note": "なんと博麗神社の床下に作られた、ごく小さな地獄です。妖精のクラウンピースが住み着いているとか。",
+  "aliases": [
+   "クラウンピースの家",
+   "ミニ地獄"
+  ],
+  "kind": "event",
+  "zone": "shrine"
+ },
+ "hakurei-boundary-01": {
+  "id": "hakurei-boundary-01",
+  "name": "博麗神社の蔵",
+  "ref": "博丽神社",
+  "source": "https://thwiki.cc/%E5%8D%9A%E4%B8%BD%E7%A5%9E%E7%A4%BE",
+  "cite": "東方三月精・東方茨歌仙",
+  "note": "境内の奥にひっそり建つ土蔵です。古い新聞や誰かが持ち込んだ不思議な品が積まれているそうですよ。",
+  "aliases": [
+   "土蔵",
+   "倉庫"
+  ],
+  "kind": "property",
+  "zone": "shrine"
+ },
+ "hakurei-boundary-02": {
+  "id": "hakurei-boundary-02",
+  "name": "神社裏の大樹",
+  "ref": "博丽神社",
+  "source": "https://thwiki.cc/%E5%8D%9A%E4%B8%BD%E7%A5%9E%E7%A4%BE",
+  "cite": "東方三月精",
+  "note": "社の裏手にそびえる大きな木です。三妖精たちが遊び回る森へと続いています。",
+  "aliases": [
+   "水楢",
+   "ミズナラ"
+  ],
+  "kind": "event",
+  "zone": "shrine"
+ },
+ "gateN-grass-01": {
+  "id": "gateN-grass-01",
+  "name": "易者の師の長屋",
+  "ref": "人类村落",
+  "source": "https://thwiki.cc/%E4%BA%BA%E7%B1%BB%E6%9D%91%E8%90%BD",
+  "cite": "東方鈴奈庵 第24〜25話",
+  "note": "かつて易者の師が暮らしていたという、里はずれの古い長屋です。妙な噂が残る一角ですね。",
+  "aliases": [
+   "鈴奈庵",
+   "長屋",
+   "易者"
+  ],
+  "kind": "property",
+  "zone": "village"
+ },
+ "grass-kourin-01": {
+  "id": "grass-kourin-01",
+  "name": "香霖堂の土蔵",
+  "ref": "香霖堂",
+  "source": "https://thwiki.cc/%E9%A6%99%E9%9C%96%E5%A0%82",
+  "cite": "東方香霖堂",
+  "note": "香霖堂の店先から小さな廊下でつながる白壁の土蔵です。珍しい外来品がまだまだ眠っているのかもしれません。",
+  "aliases": [
+   "倉庫",
+   "蔵"
+  ],
+  "kind": "property",
+  "zone": "forest"
+ },
+ "salt-cuke-01": {
+  "id": "salt-cuke-01",
+  "name": "雛人形の無人販売所",
+  "ref": "+",
+  "source": "https://gunjokikai.com/toho001/",
+  "cite": "東方求聞口授",
+  "note": "流し雛にまつわる品が静かに並ぶ、無人の売り場です。厄を流してもらいたい旅人が立ち寄っていくとか。",
+  "aliases": [
+   "雛人形",
+   "鍵山雛"
+  ],
+  "kind": "property",
+  "zone": "village"
+ },
+ "magic-larva-02": {
+  "id": "magic-larva-02",
+  "name": "妖怪西瓜の木",
+  "ref": "魔法森林",
+  "source": "https://thwiki.cc/%E9%AD%94%E6%B3%95%E6%A3%AE%E6%9E%97",
+  "cite": "東方三月精",
+  "note": "魔法の森で枝に実をつける不思議な妖怪西瓜です。普通の畑とはまるで違う光景ですね。",
+  "aliases": [
+   "すいか",
+   "妖怪スイカ",
+   "三月精"
+  ],
+  "kind": "event",
+  "zone": "forest"
+ },
+ "saishi-muenzuka-03": {
+  "id": "saishi-muenzuka-03",
+  "name": "紫の桜",
+  "ref": "无缘塚",
+  "source": "https://thwiki.cc/%E6%97%A0%E7%BC%98%E5%A1%9A",
+  "cite": "東方求聞史紀・東方花映塚",
+  "note": "無縁塚で妖艶な花を咲かせる紫の桜です。白玉楼の西行妖とはまた違う寂しげな美しさがあります。",
+  "aliases": [
+   "紫の櫻"
+  ],
+  "kind": "event",
+  "zone": "border"
+ },
+ "muenzuka-dust-02": {
+  "id": "muenzuka-dust-02",
+  "name": "ナズーリンの小屋",
+  "ref": "无缘塚",
+  "source": "https://thwiki.cc/%E6%97%A0%E7%BC%98%E5%A1%9A",
+  "cite": "東方茨歌仙",
+  "note": "探し物の達人・ナズーリンが無縁塚のそばに設けた掘っ建て小屋です。お宝探しの中継拠点にしているとか。",
+  "aliases": [
+   "掘っ建て小屋",
+   "ナズーリン"
+  ],
+  "kind": "property",
+  "zone": "border"
+ },
+ "mist-docks-03": {
+  "id": "mist-docks-03",
+  "name": "紅魔館の花園",
+  "ref": "红魔馆",
+  "source": "https://thwiki.cc/%E7%BA%A2%E9%AD%94%E9%A6%86",
+  "cite": "東方紅魔郷 3面・東方萃夢想",
+  "note": "霧の湖に面した、深紅の薔薇が咲く紅魔館の前庭です。門番の紅美鈴が昼寝していないか気になりますね。",
+  "aliases": [
+   "庭園",
+   "紅美鈴"
+  ],
+  "kind": "event",
+  "zone": "lake"
+ },
+ "docks-scarlet-01": {
+  "id": "docks-scarlet-01",
+  "name": "紅魔館正門",
+  "ref": "红魔馆",
+  "source": "https://thwiki.cc/%E7%BA%A2%E9%AD%94%E9%A6%86",
+  "cite": "東方紅魔郷 3面",
+  "note": "紅魔館と湖畔を隔てる立派な鉄門です。ここから先はメイド長や吸血鬼たちの領分になります。",
+  "aliases": [
+   "門番",
+   "紅美鈴"
+  ],
+  "kind": "event",
+  "zone": "lake"
+ },
+ "scarlet-clock-02": {
+  "id": "scarlet-clock-02",
+  "name": "紅魔館の宴会場",
+  "ref": "红魔馆",
+  "source": "https://thwiki.cc/%E7%BA%A2%E9%AD%94%E9%A6%86",
+  "cite": "東方紅魔郷・東方萃夢想",
+  "note": "大きな卓と燭台が並ぶ紅魔館の大広間です。幻想郷中の強者を集めてパーティーが開かれることもあるそうですよ。",
+  "aliases": [
+   "大広間",
+   "紅魔館ホール"
+  ],
+  "kind": "event",
+  "zone": "lake"
+ },
+ "rope-clock-01": {
+  "id": "rope-clock-01",
+  "name": "紅魔館の螺旋階段",
+  "ref": "红魔馆",
+  "source": "https://thwiki.cc/%E7%BA%A2%E9%AD%94%E9%A6%86",
+  "cite": "東方紅魔郷 5〜6面",
+  "note": "館の上層へとぐるぐる昇る長い螺旋階段です。足音が静かに響きます。",
+  "aliases": [
+   "レミリアの部屋",
+   "らせん階段"
+  ],
+  "kind": "event",
+  "zone": "lake"
+ },
+ "library-scarlet-01": {
+  "id": "library-scarlet-01",
+  "name": "月行きロケットの組立場",
+  "ref": "+",
+  "source": "https://gunjokikai.com/toho001/",
+  "cite": "東方儚月抄",
+  "note": "かつて図書館の一角で、月へ向かうロケットが組み立てられていた場所です。壮大な計画の跡がうかがえますね。",
+  "aliases": [
+   "ロケット",
+   "パチュリー",
+   "儚月抄"
+  ],
+  "kind": "event",
+  "zone": "lake"
+ },
+ "library-scarlet-02": {
+  "id": "library-scarlet-02",
+  "name": "紅魔館の地下室",
+  "ref": "红魔馆",
+  "source": "https://thwiki.cc/%E7%BA%A2%E9%AD%94%E9%A6%86",
+  "cite": "東方紅魔郷 EX・東方剛欲異聞",
+  "note": "紅魔館の地下深くに広がる薄暗い部屋です。めったに外へ出ない妹君が、ここで遊んでいるのだとか。",
+  "aliases": [
+   "フランドールの部屋",
+   "フランドール"
+  ],
+  "kind": "event",
+  "zone": "lake"
+ },
+ "kappa-genbu-01": {
+  "id": "kappa-genbu-01",
+  "name": "河童のバザー",
+  "ref": "官方场景",
+  "source": "https://thwiki.cc/%E5%AE%98%E6%96%B9%E5%9C%BA%E6%99%AF",
+  "cite": "東方求聞口授・東方茨歌仙",
+  "note": "沢の底で河童たちが開く賑やかな大バザーです。便利なのか危ないのか分からない発明品がずらりと並びます。",
+  "aliases": [
+   "玄武の沢の市",
+   "河童の市",
+   "河城にとり"
+  ],
+  "kind": "property",
+  "zone": "valley"
+ },
+ "fall-frog-01": {
+  "id": "fall-frog-01",
+  "name": "滝の裏の軌道",
+  "ref": "九天瀑布",
+  "source": "https://thwiki.cc/%E4%B9%9D%E5%A4%A9%E7%80%91%E5%B8%83",
+  "cite": "東方茨歌仙・東方風神録",
+  "note": "九天の滝の内側に敷かれた古い軌道です。山の奥へと続く秘密の運搬路のようですね。",
+  "aliases": [
+   "鉱山軌道",
+   "線路"
+  ],
+  "kind": "event",
+  "zone": "mtn"
+ },
+ "tengu-fall-02": {
+  "id": "tengu-fall-02",
+  "name": "滝裏の見張り場",
+  "ref": "九天瀑布",
+  "source": "https://thwiki.cc/%E4%B9%9D%E5%A4%A9%E7%80%91%E5%B8%83",
+  "cite": "東方風神録 4面",
+  "note": "白狼天狗の犬走椛が侵入者に目を光らせている見張り場です。下手に近づくとすぐに追い返されてしまいますよ。",
+  "aliases": [
+   "白狼天狗",
+   "犬走椛"
+  ],
+  "kind": "event",
+  "zone": "mtn"
+ },
+ "peony-cliff-02": {
+  "id": "peony-cliff-02",
+  "name": "山童の本拠",
+  "ref": "秘天崖",
+  "source": "https://thwiki.cc/%E7%A7%98%E5%A4%A9%E5%B4%96",
+  "cite": "東方虹龍洞 2面",
+  "note": "秘天崖の陰に構えられた、山童たちの賑やかな集落です。商売上手な彼女たちが掘り出し物を並べているとか。",
+  "aliases": [
+   "山城たかね",
+   "山童",
+   "やまわろ"
+  ],
+  "kind": "property",
+  "zone": "mtn"
+ },
+ "mountain-wind-01": {
+  "id": "mountain-wind-01",
+  "name": "妖怪の山の噴煙口",
+  "ref": "妖怪之山",
+  "source": "https://thwiki.cc/%E5%A6%96%E6%80%AA%E4%B9%8B%E5%B1%B1",
+  "cite": "東方求聞史紀・東方茨歌仙",
+  "note": "妖怪の山の高みから白い煙が立ち昇る火口です。かつてはこの山も活火山だった名残なのだとか。",
+  "aliases": [
+   "火山",
+   "石長姫"
+  ],
+  "kind": "event",
+  "zone": "mtn"
+ },
+ "mine-casino-01": {
+  "id": "mine-casino-01",
+  "name": "虹龍洞の坑道",
+  "ref": "虹龙洞（场景）",
+  "source": "https://thwiki.cc/%E8%99%B9%E9%BE%99%E6%B4%9E%EF%BC%88%E5%9C%BA%E6%99%AF%EF%BC%89",
+  "cite": "東方虹龍洞 4面",
+  "note": "鉱車のレールと七色の鉱石が輝く、虹龍洞の薄暗い坑道です。奥へ行くほど光が強くなっていきます。",
+  "aliases": [
+   "鉱山",
+   "鉱車"
+  ],
+  "kind": "event",
+  "zone": "mtn"
+ },
+ "lost-valWest-02": {
+  "id": "lost-valWest-02",
+  "name": "破れ寺",
+  "ref": "+",
+  "source": "https://gunjokikai.com/toho001/",
+  "cite": "東方酔蝶華",
+  "note": "かつて里を離れた者が建てたまま、いまは無人になった寂しい廃寺です。風の音だけが境内に響いています。",
+  "aliases": [
+   "廃寺",
+   "酔蝶華"
+  ],
+  "kind": "event",
+  "zone": "san"
+ },
+ "genbu-valley-01": {
+  "id": "genbu-valley-01",
+  "name": "光苔の洞窟",
+  "ref": "玄武涧",
+  "source": "https://thwiki.cc/%E7%8E%84%E6%AD%A6%E6%B6%A7",
+  "cite": "東方茨歌仙",
+  "note": "玄武の沢の谷底にある、黄緑色の光苔が幻想的に輝く洞窟です。",
+  "aliases": [
+   "ヒカリゴケ",
+   "光り苔"
+  ],
+  "kind": "event",
+  "zone": "valley"
+ },
+ "rope-moriya-03": {
+  "id": "rope-moriya-03",
+  "name": "索道山頂駅",
+  "ref": "妖怪之山",
+  "source": "https://thwiki.cc/%E5%A6%96%E6%80%AA%E4%B9%8B%E5%B1%B1",
+  "cite": "東方茨歌仙・東方酔蝶華",
+  "note": "ロープウェイを登り切った先の山頂駅です。ここから守矢神社の境内まではもう目と鼻の先ですね。",
+  "aliases": [
+   "索道",
+   "ロープウェイ"
+  ],
+  "kind": "property",
+  "zone": "mtn"
+ },
+ "moriya-autumn-01": {
+  "id": "moriya-autumn-01",
+  "name": "守矢神社の参道",
+  "ref": "守矢神社",
+  "source": "https://thwiki.cc/%E5%AE%88%E7%9F%A2%E7%A5%9E%E7%A4%BE",
+  "cite": "東方風神録 6面",
+  "note": "紅葉に彩られた山道を抜け、御柱の立つ守矢神社へと続く清らかな参道です。",
+  "aliases": [
+   "守矢神社の鳥居"
+  ],
+  "kind": "event",
+  "zone": "mtn"
+ },
+ "maze-sanct-01": {
+  "id": "maze-sanct-01",
+  "name": "四季の竪穴",
+  "ref": "浅间净秽山",
+  "source": "https://thwiki.cc/%E6%B5%85%E9%97%B4%E5%87%80%E7%A7%BD%E5%B1%B1",
+  "cite": "東方錦上京 4〜5面",
+  "note": "迷宮のただ中に穿たれた、四季の景色を映し出す不思議な竪穴です。",
+  "aliases": [
+   "四季の縦穴",
+   "維縵国"
+  ],
+  "kind": "event",
+  "zone": "san"
+ },
+ "maze-sanct-03": {
+  "id": "maze-sanct-03",
+  "name": "聖域の洞窟",
+  "ref": "浅间净秽山",
+  "source": "https://thwiki.cc/%E6%B5%85%E9%97%B4%E5%87%80%E7%A7%BD%E5%B1%B1",
+  "cite": "東方錦上京 4面",
+  "note": "聖域の地下に広がる巨大な建造物への入口です。この先に常識の通じない迷宮が口を開けています。",
+  "aliases": [
+   "ピラミッドの入口"
+  ],
+  "kind": "event",
+  "zone": "san"
+ },
+ "way-asama-01": {
+  "id": "way-asama-01",
+  "name": "汚染された化石の森",
+  "ref": "浅间净秽山",
+  "source": "https://thwiki.cc/%E6%B5%85%E9%97%B4%E5%87%80%E7%A7%BD%E5%B1%B1",
+  "cite": "東方錦上京 5面",
+  "note": "石と化した木々が立ち並ぶ、浅間浄穢山深くの不気味な森です。長い時の流れを感じさせます。",
+  "aliases": [
+   "化石森林",
+   "渡里貝子"
+  ],
+  "kind": "event",
+  "zone": "san"
+ },
+ "asama-autumn-01": {
+  "id": "asama-autumn-01",
+  "name": "浅間浄穢山の最深部",
+  "ref": "浅间净秽山",
+  "source": "https://thwiki.cc/%E6%B5%85%E9%97%B4%E5%87%80%E7%A7%BD%E5%B1%B1",
+  "cite": "東方錦上京 6面",
+  "note": "骨のような岩と石の鳥居が静まり返る、浅間浄穢山の最奥部です。",
+  "aliases": [
+   "磐永阿梨夜",
+   "鳥居"
+  ],
+  "kind": "event",
+  "zone": "san"
+ },
+ "farm-temple-01": {
+  "id": "farm-temple-01",
+  "name": "命蓮寺の山門",
+  "ref": "命莲寺",
+  "source": "https://thwiki.cc/%E5%91%BD%E8%8E%B2%E5%AF%BA",
+  "cite": "東方神霊廟 2面・東方深秘録",
+  "note": "石地蔵が迎えてくれる命蓮寺の山門です。ここをくぐれば、人間も妖怪も分け隔てなく受け入れられます。",
+  "aliases": [
+   "参拝道",
+   "山門前"
+  ],
+  "kind": "event",
+  "zone": "temple"
+ },
+ "temple-paddy-01": {
+  "id": "temple-paddy-01",
+  "name": "命蓮寺の鐘楼",
+  "ref": "命莲寺",
+  "source": "https://thwiki.cc/%E5%91%BD%E8%8E%B2%E5%AF%BA",
+  "cite": "東方茨歌仙・東方鈴奈庵",
+  "note": "命蓮寺の本堂脇に建つ立派な鐘楼です。夕暮れどきには、里のほうまで穏やかな鐘の音が響き渡ります。",
+  "aliases": [
+   "釣鐘",
+   "梵鐘",
+   "除夜の鐘"
+  ],
+  "kind": "event",
+  "zone": "temple"
+ },
+ "bamboo-eientei-02": {
+  "id": "bamboo-eientei-02",
+  "name": "催眠廊下",
+  "ref": "永远亭",
+  "source": "https://thwiki.cc/%E6%B0%B8%E8%BF%9C%E4%BA%AD",
+  "cite": "東方永夜抄 5面",
+  "note": "鈴仙の赤い瞳が見せる、方向感覚を狂わせる不思議な廊下です。気を引き締めて歩かないと迷ってしまいますよ。",
+  "aliases": [
+   "鈴仙",
+   "永夜抄",
+   "催眠の廊下"
+  ],
+  "kind": "event",
+  "zone": "bamboo"
+ },
+ "bamboo-eientei-04": {
+  "id": "bamboo-eientei-04",
+  "name": "永遠亭の丸窓",
+  "ref": "永远亭",
+  "source": "https://thwiki.cc/%E6%B0%B8%E8%BF%9C%E4%BA%AD",
+  "cite": "東方儚月抄・東方鈴奈庵",
+  "note": "竹の影越しに、満月のように切り取られた丸窓がのぞきます。永遠亭らしい雅な設えですね。",
+  "aliases": [
+   "竹取",
+   "永遠の廊下"
+  ],
+  "kind": "event",
+  "zone": "bamboo"
+ },
+ "pharma-eientei-01": {
+  "id": "pharma-eientei-01",
+  "name": "永琳の薬室",
+  "ref": "永远亭",
+  "source": "https://thwiki.cc/%E6%B0%B8%E8%BF%9C%E4%BA%AD",
+  "cite": "東方儚月抄・東方茨歌仙",
+  "note": "天井まで届く格子状の薬棚がずらりと並ぶ、八意永琳の調合室です。どんな病も治す秘薬が眠っているとか。",
+  "aliases": [
+   "八意永琳",
+   "薬棚"
+  ],
+  "kind": "property",
+  "zone": "bamboo"
+ },
+ "honey-sun-02": {
+  "id": "honey-sun-02",
+  "name": "妖精の会議場",
+  "ref": "太阳花田",
+  "source": "https://thwiki.cc/%E5%A4%AA%E9%98%B3%E8%8A%B1%E7%94%B0",
+  "cite": "東方三月精",
+  "note": "向日葵が丸く倒されてできた不思議な円陣です。妖精たちが集まって、何やら真剣に会議を開いているとか。",
+  "aliases": [
+   "ミステリーサークル",
+   "三月精",
+   "太陽の畑の円陣"
+  ],
+  "kind": "event",
+  "zone": "sun"
+ },
+ "wash-paddy-01": {
+  "id": "wash-paddy-01",
+  "name": "里の共同墓地",
+  "ref": "+",
+  "source": "https://gunjokikai.com/toho001/",
+  "cite": "東方求聞口授",
+  "note": "人間の里の人々が眠る共同墓地です。命蓮寺の墓地とは違い、ときおり妖怪に荒らされて困っているのだとか。",
+  "aliases": [
+   "共同墓地"
+  ],
+  "kind": "event",
+  "zone": "village"
+ },
+ "cave-sen-02": {
+  "id": "cave-sen-02",
+  "name": "青娥の仙界",
+  "ref": "+",
+  "source": "https://gunjokikai.com/toho001/",
+  "cite": "東方智霊奇伝",
+  "note": "命蓮寺墓地の地下から壁をすり抜けてたどり着く、霍青娥の不思議な空間です。",
+  "aliases": [
+   "霍青娥",
+   "智霊奇伝"
+  ],
+  "kind": "event",
+  "zone": "zen"
+ },
+ "sen-shinsen-01": {
+  "id": "sen-shinsen-01",
+  "name": "神霊廟前の広場",
+  "ref": "神灵庙（场景）",
+  "source": "https://thwiki.cc/%E7%A5%9E%E7%81%B5%E5%BA%99%EF%BC%88%E5%9C%BA%E6%99%AF%EF%BC%89",
+  "cite": "東方心綺楼・東方深秘録",
+  "note": "黄金の屋根を正面に見上げる、広々とした石畳の広場です。修行の気配がピンと張り詰めています。",
+  "aliases": [
+   "石畳"
+  ],
+  "kind": "event",
+  "zone": "zen"
+ },
+ "sen-shinsen-02": {
+  "id": "sen-shinsen-02",
+  "name": "神霊廟の牢",
+  "ref": "神灵庙（场景）",
+  "source": "https://thwiki.cc/%E7%A5%9E%E7%81%B5%E5%BA%99%EF%BC%88%E5%9C%BA%E6%99%AF%EF%BC%89",
+  "cite": "東方酔蝶華",
+  "note": "神霊廟の一角に設けられた重々しい牢屋です。思わぬ賓客がここに閉じ込められていたこともあるとか。",
+  "aliases": [
+   "神霊廟の牢屋",
+   "酔蝶華"
+  ],
+  "kind": "event",
+  "zone": "zen"
+ },
+ "springcloud-ship-02": {
+  "id": "springcloud-ship-02",
+  "name": "聖輦船の甲板",
+  "ref": "圣辇船",
+  "source": "https://thwiki.cc/%E5%9C%A3%E8%BE%87%E8%88%B9",
+  "cite": "東方星蓮船 3面",
+  "note": "大きな白帆が風をはらむ、雲の上の甲板です。見下ろせば幻想郷の大地が小さく広がっています。",
+  "aliases": [
+   "千石船",
+   "星蓮船"
+  ],
+  "kind": "event",
+  "zone": "ship"
+ },
+ "ship-hold-01": {
+  "id": "ship-hold-01",
+  "name": "聖輦船の船室",
+  "ref": "圣辇船",
+  "source": "https://thwiki.cc/%E5%9C%A3%E8%BE%87%E8%88%B9",
+  "cite": "東方星蓮船 4面",
+  "note": "船の内部に設けられた、畳敷きの落ち着いた船室です。空の上とは思えないほど居心地が良さそうですね。",
+  "aliases": [
+   "畳",
+   "船内"
+  ],
+  "kind": "property",
+  "zone": "ship"
+ },
+ "heaven-summit-01": {
+  "id": "heaven-summit-01",
+  "name": "有頂天の桃林",
+  "ref": "天界",
+  "source": "https://thwiki.cc/%E5%A4%A9%E7%95%8C",
+  "cite": "東方緋想天 6面",
+  "note": "甘い香りの天界の桃がたわわに実る美しい桃林です。天人たちが宴を開くのも、この花の陰だとか。",
+  "aliases": [
+   "比那名居天子",
+   "桃林"
+  ],
+  "kind": "property",
+  "zone": "sky"
+ },
+ "party-castle-02": {
+  "id": "party-castle-02",
+  "name": "輝針城の逆さ座敷",
+  "ref": "辉针城（场景）",
+  "source": "https://thwiki.cc/%E8%BE%89%E9%92%88%E5%9F%8E%EF%BC%88%E5%9C%BA%E6%99%AF%EF%BC%89",
+  "cite": "東方輝針城 5面",
+  "note": "見上げると天井に畳が敷かれている、上下あべこべの座敷です。長居すると三半規管がおかしくなりそうですね。",
+  "aliases": [
+   "輝針城内部",
+   "鬼人正邪"
+  ],
+  "kind": "event",
+  "zone": "air"
+ },
+ "castle-storm-02": {
+  "id": "castle-storm-02",
+  "name": "輝針城天守閣",
+  "ref": "辉针城（场景）",
+  "source": "https://thwiki.cc/%E8%BE%89%E9%92%88%E5%9F%8E%EF%BC%88%E5%9C%BA%E6%99%AF%EF%BC%89",
+  "cite": "東方輝針城 6面",
+  "note": "城が丸ごと逆さまなので、一番下に突き出している天守閣です。小人の姫君・少名針妙丸がここで待っています。",
+  "aliases": [
+   "天守",
+   "針妙丸"
+  ],
+  "kind": "event",
+  "zone": "air"
+ },
+ "stairs-hakugyoku-02": {
+  "id": "stairs-hakugyoku-02",
+  "name": "白玉楼の中庭",
+  "ref": "白玉楼",
+  "source": "https://thwiki.cc/%E7%99%BD%E7%8E%89%E6%A5%BC",
+  "cite": "東方妖妖夢・東方萃夢想",
+  "note": "母屋に囲まれた、端正な枯山水の石庭です。妖夢が毎朝丁寧に箒目をつけているのでしょうか。",
+  "aliases": [
+   "枯山水",
+   "石庭"
+  ],
+  "kind": "event",
+  "zone": "nether"
+ },
+ "sakura-hakugyoku-04": {
+  "id": "sakura-hakugyoku-04",
+  "name": "白玉楼の桜庭",
+  "ref": "白玉楼",
+  "source": "https://thwiki.cc/%E7%99%BD%E7%8E%89%E6%A5%BC",
+  "cite": "東方妖妖夢・東方儚月抄",
+  "note": "西行妖へと連なる、見事な桜の庭です。春には幽霊たちと一緒に花見の宴が開かれるとか。",
+  "aliases": [
+   "花見",
+   "庭師"
+  ],
+  "kind": "event",
+  "zone": "nether"
+ },
+ "hell-hellway-01": {
+  "id": "hell-hellway-01",
+  "name": "鬼の国",
+  "ref": "+",
+  "source": "https://gunjokikai.com/toho001/",
+  "cite": "東方茨歌仙・東方求聞口授",
+  "note": "かつて鬼たちが誇り高く暮らしていたと語られる伝説の地です。地獄の荒野の先にその面影が残ります。",
+  "aliases": [
+   "鬼ヶ島",
+   "伊吹萃香"
+  ],
+  "kind": "event",
+  "zone": "hell"
+ },
+ "hell-hellway-02": {
+  "id": "hell-hellway-02",
+  "name": "無間地獄",
+  "ref": "地狱",
+  "source": "https://thwiki.cc/%E5%9C%B0%E7%8B%B1",
+  "cite": "東方茨歌仙",
+  "note": "底の見えない虚無が広がるという、新地獄でもひときわ恐ろしい領域です。うっかり覗き込まない方が良さそうですね。",
+  "aliases": [
+   "茨歌仙",
+   "阿鼻"
+  ],
+  "kind": "event",
+  "zone": "hell"
+ },
+ "beastway-shore-03": {
+  "id": "beastway-shore-03",
+  "name": "彼岸の花野",
+  "ref": "彼岸",
+  "source": "https://thwiki.cc/%E5%BD%BC%E5%B2%B8",
+  "cite": "東方花映塚・東方鬼形獣 3面",
+  "note": "三途の河を渡った先に広がる、枯れることのない曼珠沙華の花野です。",
+  "aliases": [
+   "曼珠沙華",
+   "不朽の曼珠沙華"
+  ],
+  "kind": "event",
+  "zone": "higan"
+ },
+ "animal-garden-02": {
+  "id": "animal-garden-02",
+  "name": "霊長園の外濠",
+  "ref": "灵长园",
+  "source": "https://thwiki.cc/%E7%81%B5%E9%95%BF%E5%9B%AD",
+  "cite": "東方鬼形獣 5面後半",
+  "note": "鍵穴形の森をぐるりと取り囲む深い外濠です。高層ビル街の喧騒から、一気に静かな楽園へと切り替わります。",
+  "aliases": [
+   "古墳",
+   "前方後円墳"
+  ],
+  "kind": "event",
+  "zone": "animal"
+ },
+ "haniwa-garden-02": {
+  "id": "haniwa-garden-02",
+  "name": "霊長園の電子回廊",
+  "ref": "灵长园",
+  "source": "https://thwiki.cc/%E7%81%B5%E9%95%BF%E5%9B%AD",
+  "cite": "東方鬼形獣 6面",
+  "note": "工業的なモニターと光る壁が並ぶ、霊長園内部の不思議な回廊です。埴輪兵団が整然と待機しています。",
+  "aliases": [
+   "モニター",
+   "埴輪兵団"
+  ],
+  "kind": "event",
+  "zone": "animal"
+ },
+ "old-kyuto-03": {
+  "id": "old-kyuto-03",
+  "name": "旧地獄街道",
+  "ref": "旧都",
+  "source": "https://thwiki.cc/%E6%97%A7%E9%83%BD",
+  "cite": "東方地霊殿 3面",
+  "note": "青い瓦の屋並みと提灯が続く、旧都の賑やかな目抜き通りです。歩いているだけで浮き浮きしてくるような活気がありますよ。",
+  "aliases": [
+   "旧地獄の街道"
+  ],
+  "kind": "property",
+  "zone": "old"
+ },
+ "kyuto-palace-02": {
+  "id": "kyuto-palace-02",
+  "name": "地霊殿の大広間",
+  "ref": "地灵殿（场景）",
+  "source": "https://thwiki.cc/%E5%9C%B0%E7%81%B5%E6%AE%BF%EF%BC%88%E5%9C%BA%E6%99%AF%EF%BC%89",
+  "cite": "東方地霊殿 4面・東方心綺楼",
+  "note": "市松模様の床に色とりどりのステンドグラスが映える、地霊殿の壮麗な大広間です。",
+  "aliases": [
+   "ステンドグラス"
+  ],
+  "kind": "event",
+  "zone": "old"
+ },
+ "palace-firepit-01": {
+  "id": "palace-firepit-01",
+  "name": "地霊殿の中庭",
+  "ref": "地灵殿（场景）",
+  "source": "https://thwiki.cc/%E5%9C%B0%E7%81%B5%E6%AE%BF%EF%BC%88%E5%9C%BA%E6%99%AF%EF%BC%89",
+  "cite": "東方地霊殿 5面",
+  "note": "地下の灼熱地獄から立ち昇る熱気が天窓へと抜けていく、地霊殿の不思議な中庭です。",
+  "aliases": [
+   "天窓",
+   "灼熱地獄"
+  ],
+  "kind": "event",
+  "zone": "old"
+ },
+ "reactor-firepit-01": {
+  "id": "reactor-firepit-01",
+  "name": "地底都市最深部",
+  "ref": "+",
+  "source": "https://gunjokikai.com/toho001/",
+  "cite": "東方地霊殿 6面",
+  "note": "炉心の光と凄まじい熱気が渦巻く、地底都市の一番深い領域です。",
+  "aliases": [
+   "地霊殿六面"
+  ],
+  "kind": "event",
+  "zone": "fire"
+ },
+ "palace-blood-01": {
+  "id": "palace-blood-01",
+  "name": "地霊殿の柱廊",
+  "ref": "地灵殿（场景）",
+  "source": "https://thwiki.cc/%E5%9C%B0%E7%81%B5%E6%AE%BF%EF%BC%88%E5%9C%BA%E6%99%AF%EF%BC%89",
+  "cite": "東方地霊殿 4面・東方智霊奇伝",
+  "note": "高いアーチと柱が規則正しく連なる、地霊殿の奥の長い廊下です。",
+  "aliases": [
+   "アーチ",
+   "地霊殿の廊下"
+  ],
+  "kind": "event",
+  "zone": "old"
+ },
+ "mistgate-makai-01": {
+  "id": "mistgate-makai-01",
+  "name": "魔界の赤黒い封印",
+  "ref": "魔界",
+  "source": "https://thwiki.cc/%E9%AD%94%E7%95%8C",
+  "cite": "東方星蓮船 6面",
+  "note": "魔界の空を覆う赤黒い霧と結界の格子です。強大な魔力の気配が肌を刺します。",
+  "aliases": [
+   "星蓮船",
+   "赤黒い封印"
+  ],
+  "kind": "event",
+  "zone": "makai"
+ },
+ "hokkai-makai-02": {
+  "id": "hokkai-makai-02",
+  "name": "法界の光の格子",
+  "ref": "魔界",
+  "source": "https://thwiki.cc/%E9%AD%94%E7%95%8C",
+  "cite": "東方星蓮船 6面",
+  "note": "漆黒の地面に色鮮やかな光の格子が浮かぶ、法界の入口です。",
+  "aliases": [
+   "法界の格子",
+   "聖白蓮"
+  ],
+  "kind": "event",
+  "zone": "makai"
+ },
+ "dream-wheel-02": {
+  "id": "dream-wheel-02",
+  "name": "夢のジェットコースター",
+  "ref": "梦境世界",
+  "source": "https://thwiki.cc/%E6%A2%A6%E5%A2%83%E4%B8%96%E7%95%8C",
+  "cite": "東方憑依華",
+  "note": "夢の遊園地の城と観覧車の間を駆け抜ける、華やかなジェットコースターです。",
+  "aliases": [
+   "遊園地",
+   "憑依華",
+   "ジェットコースター"
+  ],
+  "kind": "event",
+  "zone": "dream"
+ },
+ "kaian-dream-03": {
+  "id": "kaian-dream-03",
+  "name": "夢の世界の格子",
+  "ref": "梦境世界",
+  "source": "https://thwiki.cc/%E6%A2%A6%E5%A2%83%E4%B8%96%E7%95%8C",
+  "cite": "東方紺珠伝 3面",
+  "note": "幻想的な格子模様と三日月が浮かぶ、夢の世界の連絡通路です。",
+  "aliases": [
+   "秘密の連絡通路"
+  ],
+  "kind": "event",
+  "zone": "dream"
+ },
+ "kaian-moonGate-03": {
+  "id": "kaian-moonGate-03",
+  "name": "月へ通じる夢の道",
+  "ref": "梦境世界",
+  "source": "https://thwiki.cc/%E6%A2%A6%E5%A2%83%E4%B8%96%E7%95%8C",
+  "cite": "東方紺珠伝 3〜4面",
+  "note": "地上と月の都を夢経由でつなぐ、不思議な光の道筋です。もうすぐ月都の門が見えてきます。",
+  "aliases": [
+   "夢の通路",
+   "紺珠伝"
+  ],
+  "kind": "event",
+  "zone": "dream"
+ },
+ "moon-sea-03": {
+  "id": "moon-sea-03",
+  "name": "月の裏側",
+  "ref": "月之都",
+  "source": "https://thwiki.cc/%E6%9C%88%E4%B9%8B%E9%83%BD",
+  "cite": "東方紺珠伝・東方儚月抄",
+  "note": "静かの海を挟んで月の表側と対をなす、澄んだ空気と都が広がる月の裏側です。",
+  "aliases": [
+   "月の裏",
+   "月面"
+  ],
+  "kind": "event",
+  "zone": "moon"
+ },
+ "watatsuki-moon-02": {
+  "id": "watatsuki-moon-02",
+  "name": "月都の高層街",
+  "ref": "月之都",
+  "source": "https://thwiki.cc/%E6%9C%88%E4%B9%8B%E9%83%BD",
+  "cite": "東方求聞史紀",
+  "note": "古風な宮殿の向こうにそびえ立つ、月の都の高度な高層建築街です。外の世界よりもはるかに進んだ技術なのだとか。",
+  "aliases": [
+   "求聞史紀",
+   "月世界"
+  ],
+  "kind": "property",
+  "zone": "moon"
+ },
+ "watatsuki-near-04": {
+  "id": "watatsuki-near-04",
+  "name": "探査機の残骸",
+  "ref": "静海",
+  "source": "https://thwiki.cc/%E9%9D%99%E6%B5%B7",
+  "cite": "東方儚月抄・東方紺珠伝",
+  "note": "静かの海の表側にぽつんと残された、かつて外の世界から送り込まれた探査機の残骸です。",
+  "aliases": [
+   "月面探査機",
+   "静かの海の探査機"
+  ],
+  "kind": "event",
+  "zone": "moon"
+ },
+ "near-sea-03": {
+  "id": "near-sea-03",
+  "name": "月の表裏の境界",
+  "ref": "月之都",
+  "source": "https://thwiki.cc/%E6%9C%88%E4%B9%8B%E9%83%BD",
+  "cite": "東方儚月抄・東方紺珠伝",
+  "note": "荒涼とした表側と、豊かな都のある裏側を隔てる見えない境界線です。",
+  "aliases": [
+   "綿月豊姫",
+   "月の境界"
+  ],
+  "kind": "event",
+  "zone": "moon"
+ },
+ "torifune-green-01": {
+  "id": "torifune-green-01",
+  "name": "鳥船の密林",
+  "ref": "鸟船（场景）",
+  "source": "https://thwiki.cc/%E9%B8%9F%E8%88%B9%EF%BC%88%E5%9C%BA%E6%99%AF%EF%BC%89",
+  "cite": "鳥船遺跡（音楽CD）",
+  "note": "閉じた宇宙ステーションの中で自由に生い茂った、鮮やかな緑の密林です。",
+  "aliases": [
+   "宇宙ステーション",
+   "鳥船遺跡"
+  ],
+  "kind": "event",
+  "zone": "torifune"
+ },
+ "check-capital-01": {
+  "id": "check-capital-01",
+  "name": "名もなき神社の縁日",
+  "ref": "灵长新益京（场景）",
+  "source": "https://thwiki.cc/%E7%81%B5%E9%95%BF%E6%96%B0%E7%9B%8A%E4%BA%AC%EF%BC%88%E5%9C%BA%E6%99%AF%EF%BC%89",
+  "cite": "七夕坂夢幻能（音楽CD）",
+  "note": "廃都のそばで鳥居をくぐった先に忽然と現れた、提灯の灯る不思議な縁日です。",
+  "aliases": [
+   "無名の神社",
+   "縁日"
+  ],
+  "kind": "event",
+  "zone": "outside"
+ },
+ "capital-school2-01": {
+  "id": "capital-school2-01",
+  "name": "東大寺大仏殿",
+  "ref": "灵长新益京（场景）",
+  "source": "https://thwiki.cc/%E7%81%B5%E9%95%BF%E6%96%B0%E7%9B%8A%E4%BA%AC%EF%BC%88%E5%9C%BA%E6%99%AF%EF%BC%89",
+  "cite": "七夕坂夢幻能（音楽CD）",
+  "note": "霊長新益京を訪れた二人が目指した、圧倒的な存在感を放つ大仏殿です。",
+  "aliases": [
+   "東大寺",
+   "大仏殿",
+   "盧舎那仏"
+  ],
+  "kind": "event",
+  "zone": "outside"
+ },
+ "capital-school2-02": {
+  "id": "capital-school2-02",
+  "name": "奈良公園跡",
+  "ref": "灵长新益京（场景）",
+  "source": "https://thwiki.cc/%E7%81%B5%E9%95%BF%E6%96%B0%E7%9B%8A%E4%BA%AC%EF%BC%88%E5%9C%BA%E6%99%AF%EF%BC%89",
+  "cite": "七夕坂夢幻能（音楽CD）",
+  "note": "人の気配が途絶えた奈良公園の跡地です。野生化した鹿たちがのんびりと草を食んでいます。",
+  "aliases": [
+   "奈良公園",
+   "鹿"
+  ],
+  "kind": "event",
+  "zone": "outside"
+ },
+ "kyoto-rail-02": {
+  "id": "kyoto-rail-02",
+  "name": "万景幕・海岸",
+  "ref": "卯酉新干线",
+  "source": "https://thwiki.cc/%E5%8D%AF%E9%85%89%E6%96%B0%E5%B9%B2%E7%BA%BF",
+  "cite": "卯酉東海道（音楽CD）",
+  "note": "地下を走る卯酉新幹線の窓いっぱいに映し出される、どこまでも青い海岸の風景です。",
+  "aliases": [
+   "海辺",
+   "卯酉東海道"
+  ],
+  "kind": "event",
+  "zone": "outside"
+ },
+ "rail-tokyo-02": {
+  "id": "rail-tokyo-02",
+  "name": "万景幕・松林",
+  "ref": "卯酉新干线",
+  "source": "https://thwiki.cc/%E5%8D%AF%E9%85%89%E6%96%B0%E5%B9%B2%E7%BA%BF",
+  "cite": "卯酉東海道（音楽CD）",
+  "note": "反対側の車窓に流れていく、のどかな草原と松林の景色です。本当に地下を走っているとは思えませんね。",
+  "aliases": [
+   "草原",
+   "卯酉東海道"
+  ],
+  "kind": "event",
+  "zone": "outside"
+ },
+ "mSpace": {
+  "id": "mSpace",
+  "name": "魔空間",
+  "ref": "官方场景（旧作）",
+  "source": "https://thwiki.cc/%E5%AE%98%E6%96%B9%E5%9C%BA%E6%99%AF%EF%BC%88%E6%97%A7%E4%BD%9C%EF%BC%89",
+  "cite": "東方怪綺談",
+  "note": "門をくぐると、荒れた地の上に星空が広がります。",
+  "kind": "gain",
+  "zone": "legacyM"
+ },
+ "ruins": {
+  "id": "ruins",
+  "name": "ヴィナの廃墟",
+  "ref": "官方场景（旧作）",
+  "source": "https://thwiki.cc/%E5%AE%98%E6%96%B9%E5%9C%BA%E6%99%AF%EF%BC%88%E6%97%A7%E4%BD%9C%EF%BC%89",
+  "cite": "東方靈異伝",
+  "note": "紫と褐色に染まった遺跡です。魔界の奥へ道が続いています。",
+  "kind": "event",
+  "zone": "legacyM"
+ },
+ "fallen": {
+  "id": "fallen",
+  "name": "堕ちたる神殿",
+  "ref": "官方场景（旧作）",
+  "source": "https://thwiki.cc/%E5%AE%98%E6%96%B9%E5%9C%BA%E6%99%AF%EF%BC%88%E6%97%A7%E4%BD%9C%EF%BC%89",
+  "cite": "東方靈異伝",
+  "note": "魔界の旅路の先にある神殿です。炎の向こうに丸い影が浮かんでいます。",
+  "aliases": [
+   "サリエル"
+  ],
+  "kind": "event",
+  "zone": "legacyM"
+ },
+ "snow": {
+  "id": "snow",
+  "name": "氷雪世界",
+  "ref": "官方场景（旧作）",
+  "source": "https://thwiki.cc/%E5%AE%98%E6%96%B9%E5%9C%BA%E6%99%AF%EF%BC%88%E6%97%A7%E4%BD%9C%EF%BC%89",
+  "cite": "東方怪綺談",
+  "note": "魔界街道の先には、一年じゅう氷に閉ざされた世界が広がっています。",
+  "aliases": [
+   "氷雪の世界",
+   "ユキ",
+   "マイ"
+  ],
+  "kind": "gain",
+  "zone": "legacyM"
+ },
+ "oldE": {
+  "id": "oldE",
+  "name": "東の国",
+  "ref": "官方场景（旧作）",
+  "source": "https://thwiki.cc/%E5%AE%98%E6%96%B9%E5%9C%BA%E6%99%AF%EF%BC%88%E6%97%A7%E4%BD%9C%EF%BC%89",
+  "cite": "東方旧作",
+  "note": "東の国の山の中に、ひっそりと博麗神社が建っています。",
+  "aliases": [
+   "旧作"
+  ],
+  "kind": "gain",
+  "zone": "oldE"
+ },
+ "oldHill": {
+  "id": "oldHill",
+  "name": "神社裏の山",
+  "ref": "官方场景（旧作）",
+  "source": "https://thwiki.cc/%E5%AE%98%E6%96%B9%E5%9C%BA%E6%99%AF%EF%BC%88%E6%97%A7%E4%BD%9C%EF%BC%89",
+  "cite": "東方封魔録",
+  "note": "神社の裏山です。煉瓦の道の先には異界への入口があるとか。",
+  "aliases": [
+   "神社裏山"
+  ],
+  "kind": "gain",
+  "zone": "oldE"
+ },
+ "oldSky": {
+  "id": "oldSky",
+  "name": "異空",
+  "ref": "官方场景（旧作）",
+  "source": "https://thwiki.cc/%E5%AE%98%E6%96%B9%E5%9C%BA%E6%99%AF%EF%BC%88%E6%97%A7%E4%BD%9C%EF%BC%89",
+  "cite": "東方封魔録",
+  "note": "里香を追いかけた先で、辺りの空の色が次々と変わります。",
+  "aliases": [
+   "封魔録"
+  ],
+  "kind": "event",
+  "zone": "oldE"
+ },
+ "dreamM": {
+  "id": "dreamM",
+  "name": "夢幻世界",
+  "ref": "官方场景（旧作）",
+  "source": "https://thwiki.cc/%E5%AE%98%E6%96%B9%E5%9C%BA%E6%99%AF%EF%BC%88%E6%97%A7%E4%BD%9C%EF%BC%89",
+  "cite": "東方幻想郷",
+  "note": "血の湖のその先に、星と赤い月の見える世界が広がります。",
+  "kind": "event",
+  "zone": "oldD"
+ },
+ "lakeM": {
+  "id": "lakeM",
+  "name": "血の湖",
+  "ref": "官方场景（旧作）",
+  "source": "https://thwiki.cc/%E5%AE%98%E6%96%B9%E5%9C%BA%E6%99%AF%EF%BC%88%E6%97%A7%E4%BD%9C%EF%BC%89",
+  "cite": "東方幻想郷",
+  "note": "紫がかった湖です。石柱の間に注連縄が渡してあります。",
+  "aliases": [
+   "血の池"
+  ],
+  "kind": "gain",
+  "zone": "oldD"
+ },
+ "illusion": {
+  "id": "illusion",
+  "name": "幻夢界",
+  "ref": "官方场景（旧作）",
+  "source": "https://thwiki.cc/%E5%AE%98%E6%96%B9%E5%9C%BA%E6%99%AF%EF%BC%88%E6%97%A7%E4%BD%9C%EF%BC%89",
+  "cite": "東方怪綺談",
+  "note": "現世から魔界へ向かう途中に通る、二つの世界の狭間です。",
+  "kind": "event",
+  "zone": "oldD"
+ },
+ "oldH": {
+  "id": "oldH",
+  "name": "地獄・旧作",
+  "ref": "官方场景（旧作）",
+  "source": "https://thwiki.cc/%E5%AE%98%E6%96%B9%E5%9C%BA%E6%99%AF%EF%BC%88%E6%97%A7%E4%BD%9C%EF%BC%89",
+  "cite": "東方靈異伝",
+  "note": "博麗神社から分かれるもう一つの道は、地獄へ続いています。",
+  "aliases": [
+   "靈異伝"
+  ],
+  "kind": "event",
+  "zone": "oldH"
+ },
+ "oldHok": {
+  "id": "oldHok",
+  "name": "祠群",
+  "ref": "官方场景（旧作）",
+  "source": "https://thwiki.cc/%E5%AE%98%E6%96%B9%E5%9C%BA%E6%99%AF%EF%BC%88%E6%97%A7%E4%BD%9C%EF%BC%89",
+  "cite": "東方靈異伝",
+  "note": "小さな祠が並んでいます。かつて魅魔が封じられていたそうです。",
+  "aliases": [
+   "祠",
+   "魅魔"
+  ],
+  "kind": "event",
+  "zone": "oldH"
+ },
+ "oldFire": {
+  "id": "oldFire",
+  "name": "炎の腐界",
+  "ref": "官方场景（旧作）",
+  "source": "https://thwiki.cc/%E5%AE%98%E6%96%B9%E5%9C%BA%E6%99%AF%EF%BC%88%E6%97%A7%E4%BD%9C%EF%BC%89",
+  "cite": "東方靈異伝",
+  "note": "静かなる神殿の手前まで、どこを見ても炎が揺らめいています。",
+  "aliases": [
+   "菊理"
+  ],
+  "kind": "event",
+  "zone": "oldH"
+ },
+ "scarletGate": {
+  "id": "scarletGate",
+  "name": "紅魔館正門・花園",
+  "ref": "红魔馆",
+  "source": "https://thwiki.cc/%E7%BA%A2%E9%AD%94%E9%A6%86",
+  "cite": "東方紅魔郷 3面",
+  "note": "湖に面した紅魔館の鉄門と薔薇の前庭です。",
+  "kind": "event",
+  "zone": "lake"
+ },
+ "aW": {
+  "id": "aW",
+  "name": "畜生界のビル街",
+  "ref": "畜生界",
+  "source": "https://thwiki.cc/%E7%95%9C%E7%94%9F%E7%95%8C",
+  "cite": "東方鬼形獣 5面・東方獣王園",
+  "note": "空を塞ぐ超高層ビルが林立する西新宿風の過密街区です。",
+  "kind": "property",
+  "zone": "animal"
+ },
+ "kyutoE": {
+  "id": "kyutoE",
+  "name": "旧地獄街道",
+  "ref": "旧都",
+  "source": "https://thwiki.cc/%E6%97%A7%E9%83%BD",
+  "cite": "東方地霊殿 3面",
+  "note": "旧都の東を貫く賑やかな目抜き通りです。",
+  "kind": "property",
+  "zone": "old"
+ },
+ "makaiE": {
+  "id": "makaiE",
+  "name": "魔界の門",
+  "ref": "官方场景（旧作）",
+  "source": "https://thwiki.cc/%E5%AE%98%E6%96%B9%E5%9C%BA%E6%99%AF%EF%BC%88%E6%97%A7%E4%BD%9C%EF%BC%89",
+  "cite": "東方怪綺談・東方靈異伝",
+  "note": "魔界と古い記憶の区画を繋ぐ大門です。",
+  "kind": "event",
+  "zone": "makai"
+ },
+ "doorW": {
+  "id": "doorW",
+  "name": "春冬の扉",
+  "ref": "后户之国",
+  "source": "https://thwiki.cc/%E5%90%8E%E6%88%B7%E4%B9%8B%E5%9B%BD",
+  "cite": "東方天空璋",
+  "note": "春と冬の方角へ開いた後戸の扉です。",
+  "kind": "event",
+  "zone": "back"
+ },
+ "doorE": {
+  "id": "doorE",
+  "name": "夏秋の扉",
+  "ref": "后户之国",
+  "source": "https://thwiki.cc/%E5%90%8E%E6%88%B7%E4%B9%8B%E5%9B%BD",
+  "cite": "東方天空璋",
+  "note": "夏と秋の方角へ開いた後戸の扉です。",
+  "kind": "event",
+  "zone": "back"
+ }
+}

@@ -1,0 +1,339 @@
+# v3.2 1次骨格道路網（2次・3次のT字細街路と本土の脇道は proto_build.py の都市工学アルゴリズムが自動生成！）
+# =====================================================================
+# 1. 人間の里（江戸型：緩やかに曲がる5街道＋外周通り。内部のT字横丁・路地は自動細分化！）
+# =====================================================================
+:boulevard
+vW -16,-1 soba
+soba start
+start pub
+pub 16,-1 vE
+vN 0,14 school
+school start
+start sweet
+sweet 0,-13 vS
+:street
+vW salt
+salt hieda
+hieda -5,15 vN
+vN 7,15 suzu
+suzu fire
+fire vE
+hieda school
+school suzu
+vW wash
+wash kiri
+kiri -6,-15 vS
+vS 6,-15 dango
+dango fisher
+fisher vE
+kiri sweet
+sweet dango
+
+# =====================================================================
+# 2. 幻想郷本土（幹線街道・湖畔・山道。大きな区画内部には自然な脇道・連絡路を自動生成！）
+# =====================================================================
+:road
+vE 30,2 inari
+inari 42,4 beast
+beast 63,2 torii
+torii hakurei
+inari 38,12 spring
+spring 51,20 phantom
+phantom 66,11 torii
+hakurei 93,11 boundary
+boundary fairy
+fairy 77,31 cem
+cem 73,18 torii
+hakurei eastSpring
+eastSpring change
+change 64,-20 night
+night 43,-19 canal
+change 81,-23 purple
+purple 82,-38 lily
+vN grass
+grass kourin
+suzu 17,19 tanuki
+tanuki 13,29 grass
+tanuki 32,22 spring
+tanuki 30,30 pond
+pond 44,44 saishi
+kourin chirei
+chirei mari
+mari magic
+kourin 9,46 magic
+magic 18,54 alice
+alice 38,54 saishi
+alice 28,62 signal
+signal 41,62 saishi
+magic 9,60 oldfairy
+oldfairy -1,65 haunt
+oldfairy 18,69 signal
+saishi 60,56 muenzuka
+muenzuka 72,47 cem
+fisher 24,-12 canal
+vS dorm
+wash -16,-18 paddy
+canal 30,-25 bamboo
+bamboo 40,-38 eientei
+eientei 55,-48 moonexpo
+moonexpo 67,-50 lily
+lily 74,-54 ridge
+bamboo 26,-36 rabbit
+rabbit pharma
+pharma eientei
+pharma 48,-54 moonexpo
+dorm 6,-38 sun
+dorm 13,-34 rabbit
+sun 10,-55 sundown
+sundown 26,-56 pharma
+sun stage
+stage -24,-46 yume
+paddy temple
+temple -33,-23 grave
+grave yume
+grave late
+baths late
+yume -48,-49 shinsen
+paddy -22,-31 yume
+vW jizo
+jizo farm
+farm temple
+jizo octo
+octo -33,18 ice
+ice -41,17 mist
+mist -55,16 scarletGate
+scarletGate scarlet
+scarlet -73,19 ruin
+ruin -62,8 mist
+mist -50,4 geyser
+geyser -59,-6 baths
+baths -42,-12 farm
+baths power
+geyser power
+power lift
+ruin -81,3 hole
+hole -77,-11 lift
+hole -88,10 valWest
+valWest -80,26 scarlet
+:mount
+salt -18,18 cuke
+cuke kappa
+chirei kappa
+octo -28,22 pine
+pine kappa
+ice -36,27 cape
+cape -35,31 pine
+kappa genbu
+genbu -12,44 mari
+genbu peony
+peony -12,58 haunt
+genbu -22,39 valley
+valley pine
+valley -29,42 fall
+fall frog
+frog -43,38 cape
+fall tengu
+tengu -30,64 mountain
+peony -15,61 cliff
+tengu -18,63 cliff
+cliff -15,72 mine
+mine -6,74 casino
+cliff -7,69 casino
+casino 4,70 oldfairy
+frog -49,50 wind
+frog rope
+wind moriya
+mountain -46,63 wind
+scarlet -63,34 rope
+scarlet -75,33 lost
+valWest -85,31 lost
+lost sanct
+moriya -70,54 sanct
+sanct -79,58 asama
+asama -72,62 moriya
+:cable
+rope moriya
+
+# =====================================================================
+# 3. 彼岸（三途の河）＆ 新地獄・畜生界（新宿型ハイブリッド都市）
+# =====================================================================
+:road
+asama -88,67 way
+way sai
+:boat
+sai sanzu
+sanzu shore
+sai hN
+hN shore
+:road
+shore -143,76 hell
+shore -130,75 hellE
+hell hellE
+:boulevard
+hell aNW
+hellE aN
+aNW aN
+aN animal
+aNW aW
+aW aSW
+aSW aS
+aS aSE
+aSE aE
+aE animal
+:street
+aW garden
+garden aE
+aN garden
+garden aS
+:cliff
+way -102,58 animal
+valWest -99,28 aE
+
+# =====================================================================
+# 4. 旧地獄・旧都・灼熱地獄跡（大断崖スロープ＋崖下歓楽街：内部T字横丁を自動生成！）
+# =====================================================================
+:cliff
+aSW -149,9 onsen
+aS -128,9 old
+aSE -105,9 deep
+hole -95,-1 deep
+lift -95,-23 reactor
+:boulevard
+onsen old
+old deep
+onsen kyutoW
+kyutoW palace
+kyutoW kyuto
+kyuto kyutoE
+deep kyutoE
+kyutoE reactor
+old kyuto
+:street
+kyuto firepit
+palace firepit
+firepit reactor
+palace blood
+blood fireS
+fireS firepit
+fireS -115,-37 reactor
+
+# =====================================================================
+# 5. 聖輦船・魔界・旧作オマケ・後戸・夢（外縁グランド・リング！）
+# =====================================================================
+:cloud
+late -70,-37 ship
+ship -100,-55 makai
+ship -68,-51 shinsen
+:cliff
+blood -147,-53 hokkai
+fireS -122,-54 makai
+:road
+hokkai makai
+hokkai makaiS
+makaiS makaiE
+makai makaiE
+makaiE oldM
+oldM -80,-90 oldShrine
+oldM -77,-96 ellen
+oldShrine ellen
+ellen -50,-96 hallM
+oldShrine -53,-90 hallM
+shinsen -57,-73 oldShrine
+hallM -26,-88 doorW
+hallM -17,-99 doorS
+stage -13,-67 doorW
+sundown 17,-72 doorE
+doorW -5,-85 doors
+doors 12,-85 doorE
+doorW -8,-96 doorS
+doorS doors
+doorS 14,-96 doorE
+doorE 30,-82 wheel
+doorS 38,-102 dreamS
+wheel dream
+dream kaian
+dream dreamS
+dreamS kaian
+wheel 57,-71 ridge
+:cloud
+# 夢↔月の都（短縮接続：2〜3マス！）
+kaian moonGate
+dreamS moonS
+
+# =====================================================================
+# 6. 月の都（条坊制：左右対称の計画都城）＋鳥船
+# =====================================================================
+:boulevard
+moonGate moon
+moon sea
+moon watatsuki
+moon orchard
+:street
+moonGate 108,-66 watatsuki
+moonGate moonS
+moonS orchard
+watatsuki 133,-68 sea
+orchard 133,-90 sea
+watatsuki torifune
+sea torifune
+
+# =====================================================================
+# 7. 東：外の世界（大結界越え・短縮接続＋京都碁盤×卯酉新幹線×東京新宿型！）
+# =====================================================================
+:cloud
+# 鳥船↔外の世界（2本のスッキリ並行した短縮階段：各2〜3マス！）
+torifune seven
+watatsuki outS
+# 博麗大結界（短縮接続：2〜3マス！）
+boundary out
+purple capital
+:boulevard
+out 119,14 school2
+school2 tokyo
+bar kyoto
+kyoto outNE
+outNE tokyo
+renda bar
+bar out
+out capital
+capital outS
+outS seven
+seven tokyo
+:street
+renda kyoto
+renda zenko
+zenko outNE
+kyoto school2
+school2 outS
+capital school2
+:rail
+kyoto rail
+rail tokyo
+
+# =====================================================================
+# 8. 北：上空テラス ＆ 北東：冥界テラス（すべて2〜3マスの短縮接続！）
+# =====================================================================
+:cloud
+hN villa
+mountain sky
+mine rainbow
+signal air
+villa sky
+sky summit
+summit rainbow
+sky rainbow
+summit 6,99 air
+rainbow 4,83 air
+air castle
+castle skyE
+skyE barrier
+muenzuka barrier
+barrier 94,78 nether
+nether 120,83 hakugyoku
+barrier 104,66 netherS
+nether netherS
+hakugyoku 130,75 netherS
+hakugyoku netherE
+netherS netherE
+netherS renda
+netherE zenko
